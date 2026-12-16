@@ -34,10 +34,39 @@ Direito Administrativo 7 · Administração Geral 4 · Gestão Estratégica 3 ·
 Comportamento Organizacional 3 · Materiais e Logística 5 · Lei 13.303/2016 (arts. 28–90) 3 · Ética 1.
 
 ## Histórico
-- Concurso anterior da CETESB (Edital 01/2023, provas em 2024) também foi organizado pela FCC.
-- Provas de 2009 e 2013 foram aplicadas pela VUNESP (não servem como referência de banca).
+- Concurso anterior da CETESB (Edital 01/2023, provas em 2024) também foi organizado pela FCC. O caderno de 2024 **não está disponível publicamente** e por isso não entrou no banco.
+- Provas de 2009 e 2013 foram aplicadas pela VUNESP. Elas entraram no banco por serem da própria CETESB, mas são sempre identificadas como VUNESP.
+
+## Base de provas reais (seed/provas-reais/)
+16 cadernos de provas oficiais foram baixados, lidos e extraídos com o gabarito oficial de cada banca.
+
+| Prova | Banca | Cargo |
+|---|---|---|
+| TRT-4 2022, 2015, 2011 | FCC | Técnico Judiciário – Área Administrativa |
+| Manausprev 2021 | FCC | Técnico Previdenciário – Administrativa |
+| CREMESP 2016 | FCC | Oficial Administrativo |
+| INSS 2012 | FCC | Técnico do Seguro Social |
+| Banco do Brasil 2013 | FCC | Escriturário |
+| SABESP 2018 | FCC | Técnico em Gestão / Administração |
+| Metrô-SP 2014 | FCC | Agente Administrativo, Secretária, Oficial Logística Almoxarifado |
+| CETESB 2009 e 2013 | VUNESP | Técnico Administrativo (+ RH, Secretária, Escriturário em 2013) |
+
+- **421 questões reais** cobrem o conteúdo do edital de 2026. Cada uma tem prova, ano e número original, gabarito oficial e comentário de resolução.
+- Ficaram de fora as questões fora do edital, as anuladas, as duplicadas entre cadernos e as que dependem de figura impossível de reproduzir.
+- Os dados de cada prova estão em `bank.json` (`exams[*]`): questões usadas, fora do edital, excluídas, anuladas e duplicadas.
+- A **recorrência** de cada tópico é uma contagem real: "caiu N× em P das 16 provas", com a lista de onde caiu. Os níveis (alta, média, baixa) vêm dessa contagem e estão em `recur.json` e `levels.json`.
+- **Questões inéditas.** Elas só existem nos tópicos com menos de 3 questões reais e são rotuladas "Questão inédita (estilo FCC) — NÃO caiu em prova".
+- Algumas questões vêm de leis correlatas (8.112, 8.666, 10.520). Elas aparecem marcadas como "correlata" porque o edital de 2026 cobra a Lei 13.303 e a Lei 10.520 foi revogada.
+- Metrô 2014 Almoxarifado, Q49: o gabarito oficial é 136, mas o enunciado admite 108. O ponto está anotado no comentário.
+
+Para regenerar os dados:
+
+```
+cd seed/provas-reais/scripts
+python3 finalize.py && python3 bank.py && python3 gensql.py   # gera load/00..14.sql
+```
 
 ## Observações de honestidade dos dados
-- As questões do banco são **inéditas, escritas no estilo FCC** para treino — não são reproduções de provas.
-- A recorrência ("X de 3 provas") é uma **estimativa** baseada no padrão de cobrança da FCC em provas administrativas de nível médio, não uma contagem auditada.
+- As questões reais podem ser conferidas na prova original: o link ou a busca está em `exams.source_url` e `exams.search_url`.
+- Os comentários de resolução foram escritos para esta plataforma; o gabarito é sempre o oficial.
 - Vídeos foram selecionados de resultados reais do YouTube (verificados em 16/12/2026); artigos com HTTP 404 foram descartados.

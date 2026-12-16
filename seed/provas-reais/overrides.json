@@ -65,5 +65,13 @@
  },
  "fcc-bb-2013#22": {
   "statement": "Ao final do atendimento por telefone, o usuário de um serviço é convidado a atribuir nota de 1 a 5 para o atendimento, sendo 1 a nota atribuída ao péssimo atendimento e 5 a nota ao atendimento excelente. Ao final de um dia de atendimentos, os seguintes dados foram tabulados:\n\n| Retorno do usuário (notas) | Total de usuários | Cálculos auxiliares |\n|---|---|---|\n| 1 | 12 | 1 × 12 = 12 |\n| 2 | 30 | 2 × 30 = 60 |\n| 3 | 48 | 3 × 48 = 144 |\n| 4 | 21 | 4 × 21 = 84 |\n| 5 | 9 | 5 × 9 = 45 |\n| Não responderam à pesquisa | 80 | Total = 345 |\n| TOTAL | 200 | |\n\nA média de notas dadas pelos usuários que responderam à pesquisa foi"
+ },
+ "fcc-bb-2013#17": {
+  "statement": "Em uma planilha eletrônica de cálculo, quando digita-se =MOD(M;N), seguido de Enter, o resultado que será apresentado é o resto da divisão de M por N. Por exemplo, se o campo A1 da planilha está preenchido com o número 29, e o campo B3 com o número 12, digitando, em algum campo livre da planilha, =MOD(A1;B3), seguido de Enter, ela apresentará como resultado o número 5, que é o resto da divisão de 29 por 12. Observe os números preenchidos em três campos (células) de uma planilha de cálculo.\n\n| | A | B | C | D |\n|---|---|---|---|---|\n| 1 | 14 | 33 | 18 | |\n\n Se for digitada, no campo D1, a fórmula =MOD(A1+B1;C1), seguida de Enter, o resultado que será apresentado pela planilha nesse campo é igual a",
+  "adapted": "Planilha da prova (imagem) transcrita em tabela."
+ },
+ "fcc-inss-2012#19": {
+  "statement": "Pedro trabalha em uma pequena imobiliária cujo escritório possui cinco computadores ligados em uma rede com topologia estrela. Os computadores nessa rede são ligados por cabos de par trançado a um switch (concentrador) que filtra e encaminha pacotes entre os computadores da rede, como mostra a figura abaixo.\n\n[Figura na prova: cinco computadores, cada um ligado por cabo a um switch central — topologia estrela.]\n\n Certo dia, Pedro percebeu que não conseguia mais se comunicar com nenhum outro computador da rede. Vários são os motivos que podem ter causado esse problema, EXCETO:",
+  "adapted": "Figura da rede descrita em texto."
  }
 }

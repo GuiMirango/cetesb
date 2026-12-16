@@ -5224,7 +5224,7 @@
   "n": 19,
   "section": "CONHECIMENTOS GERAIS",
   "support": null,
-  "statement": "Pedro trabalha em uma pequena imobiliária cujo escritório possui cinco computadores ligados em uma rede com topologia estrela. Os computadores nessa rede são ligados por cabos de par trançado a um switch (concentrador) que filtra e encaminha pacotes entre os computadores da rede, como mostra a figura abaixo. Certo dia, Pedro percebeu que não conseguia mais se comunicar com nenhum outro computador da rede. Vários são os motivos que podem ter causado esse problema, EXCETO:",
+  "statement": "Pedro trabalha em uma pequena imobiliária cujo escritório possui cinco computadores ligados em uma rede com topologia estrela. Os computadores nessa rede são ligados por cabos de par trançado a um switch (concentrador) que filtra e encaminha pacotes entre os computadores da rede, como mostra a figura abaixo.\n\n[Figura na prova: cinco computadores, cada um ligado por cabo a um switch central — topologia estrela.]\n\n Certo dia, Pedro percebeu que não conseguia mais se comunicar com nenhum outro computador da rede. Vários são os motivos que podem ter causado esse problema, EXCETO:",
   "options": {
    "A": "O cabo de rede de um dos demais computadores da rede pode ter se rompido.",
    "B": "A placa de rede do computador de Pedro pode estar danificada.",
@@ -5233,6 +5233,7 @@
    "E": "Modificações nas configurações do computador de Pedro podem ter tornado as configurações de rede incorretas."
   },
   "answer": "A",
+  "adapted": "Figura da rede descrita em texto.",
   "status": "ok"
  },
  {
@@ -6444,7 +6445,7 @@
   "n": 17,
   "section": "CONHECIMENTOS BÁSICOS",
   "support": null,
-  "statement": "Em uma planilha eletrônica de cálculo, quando digita-se =MOD(M;N), seguido de Enter, o resultado que será apresentado é o resto da divisão de M por N. Por exemplo, se o campo A1 da planilha está preenchido com o número 29, e o campo B3 com o número 12, digitando, em algum campo livre da planilha, =MOD(A1;B3), seguido de Enter, ela apresentará como resultado o número 5, que é o resto da divisão de 29 por 12. Observe os números preenchidos em três campos (células) de uma planilha de cálculo. Se for digitada, no campo D1, a fórmula =MOD(A1+B1;C1), seguida de Enter, o resultado que será apresentado pela planilha nesse campo é igual a",
+  "statement": "Em uma planilha eletrônica de cálculo, quando digita-se =MOD(M;N), seguido de Enter, o resultado que será apresentado é o resto da divisão de M por N. Por exemplo, se o campo A1 da planilha está preenchido com o número 29, e o campo B3 com o número 12, digitando, em algum campo livre da planilha, =MOD(A1;B3), seguido de Enter, ela apresentará como resultado o número 5, que é o resto da divisão de 29 por 12. Observe os números preenchidos em três campos (células) de uma planilha de cálculo.\n\n| | A | B | C | D |\n|---|---|---|---|---|\n| 1 | 14 | 33 | 18 | |\n\n Se for digitada, no campo D1, a fórmula =MOD(A1+B1;C1), seguida de Enter, o resultado que será apresentado pela planilha nesse campo é igual a",
   "options": {
    "A": "11.",
    "B": "1.",
@@ -6453,6 +6454,7 @@
    "E": "4."
   },
   "answer": "A",
+  "adapted": "Planilha da prova (imagem) transcrita em tabela.",
   "status": "ok"
  },
  {
