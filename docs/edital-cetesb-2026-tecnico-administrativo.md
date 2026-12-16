@@ -44,11 +44,11 @@ Comportamento Organizacional 3 · Materiais e Logística 5 · Lei 13.303/2016 (a
 |---|---|---|
 | TRT-4 2022, 2015, 2011 | FCC | Técnico Judiciário – Área Administrativa |
 | Manausprev 2021 | FCC | Técnico Previdenciário – Administrativa |
-| CREMESP 2016 | FCC | Oficial Administrativo |
+| CREMESP 2016 | FCC | Oficial Administrativo – Área Administrativa |
 | INSS 2012 | FCC | Técnico do Seguro Social |
 | Banco do Brasil 2013 | FCC | Escriturário |
-| SABESP 2018 | FCC | Técnico em Gestão / Administração |
-| Metrô-SP 2014 | FCC | Agente Administrativo, Secretária, Oficial Logística Almoxarifado |
+| SABESP 2018 | FCC | Técnico em Gestão 01 |
+| Metrô-SP 2014 | FCC | Assistente Administrativo Júnior (geral e Secretaria), Oficial Logística Almoxarifado I |
 | CETESB 2009 e 2013 | VUNESP | Técnico Administrativo (+ RH, Secretária, Escriturário em 2013) |
 
 - **421 questões reais** cobrem o conteúdo do edital de 2026. Cada uma tem prova, ano e número original, gabarito oficial e comentário de resolução.
