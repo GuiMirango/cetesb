@@ -1,0 +1,1 @@
+UPDATE questions SET source_label='Questão inédita (estilo FCC) — NÃO caiu em prova; usada só porque o tema quase não apareceu nas provas analisadas', badge=NULL WHERE is_real=false;

@@ -1,0 +1,1612 @@
+{
+ "lp-interpretacao": {
+  "hits": 52,
+  "provas": 12,
+  "refs": [
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q2",
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q3",
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q1",
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q2",
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q11",
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q12",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q1",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q9",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q1",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q2",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q4",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q12",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q13",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q1",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q2",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q4",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q5",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q6",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q8",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q9",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q1",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q11",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q12",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q14",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q15",
+   "FCC Banco do Brasil 2013 (Escriturário) Q1",
+   "FCC Banco do Brasil 2013 (Escriturário) Q2",
+   "FCC Banco do Brasil 2013 (Escriturário) Q7",
+   "FCC Banco do Brasil 2013 (Escriturário) Q8",
+   "FCC Banco do Brasil 2013 (Escriturário) Q9",
+   "FCC Banco do Brasil 2013 (Escriturário) Q10",
+   "FCC Banco do Brasil 2013 (Escriturário) Q11",
+   "FCC Banco do Brasil 2013 (Escriturário) Q12",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q1",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q2",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q3",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q4",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q11",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q12",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q15",
+   "VUNESP CETESB 2013 (Escriturário) Q17",
+   "VUNESP CETESB 2013 (Escriturário) Q18",
+   "FCC INSS 2012 (Técnico do Seguro Social) Q9",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q1",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q2",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q5",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q6",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q7",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q1",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q2",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q14",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q15"
+  ],
+  "ids": [
+   "fcc-trt4-2022#2",
+   "fcc-trt4-2022#3",
+   "fcc-manausprev-2021#1",
+   "fcc-manausprev-2021#2",
+   "fcc-manausprev-2021#11",
+   "fcc-manausprev-2021#12",
+   "fcc-sabesp-2018#1",
+   "fcc-sabesp-2018#9",
+   "fcc-cremesp-2016#1",
+   "fcc-cremesp-2016#2",
+   "fcc-cremesp-2016#4",
+   "fcc-cremesp-2016#12",
+   "fcc-cremesp-2016#13",
+   "fcc-trt4-2015#1",
+   "fcc-trt4-2015#2",
+   "fcc-trt4-2015#4",
+   "fcc-trt4-2015#5",
+   "fcc-trt4-2015#6",
+   "fcc-trt4-2015#8",
+   "fcc-trt4-2015#9",
+   "fcc-metro-2014-aa#1",
+   "fcc-metro-2014-aa#11",
+   "fcc-metro-2014-aa#12",
+   "fcc-metro-2014-aa#14",
+   "fcc-metro-2014-aa#15",
+   "fcc-bb-2013#1",
+   "fcc-bb-2013#2",
+   "fcc-bb-2013#7",
+   "fcc-bb-2013#8",
+   "fcc-bb-2013#9",
+   "fcc-bb-2013#10",
+   "fcc-bb-2013#11",
+   "fcc-bb-2013#12",
+   "vunesp-cetesb-2013#1",
+   "vunesp-cetesb-2013#2",
+   "vunesp-cetesb-2013#3",
+   "vunesp-cetesb-2013#4",
+   "vunesp-cetesb-2013#11",
+   "vunesp-cetesb-2013#12",
+   "vunesp-cetesb-2013#15",
+   "vunesp-cetesb-2013-esc#17",
+   "vunesp-cetesb-2013-esc#18",
+   "fcc-inss-2012#9",
+   "fcc-trt4-2011#1",
+   "fcc-trt4-2011#2",
+   "fcc-trt4-2011#5",
+   "fcc-trt4-2011#6",
+   "fcc-trt4-2011#7",
+   "vunesp-cetesb-2009#1",
+   "vunesp-cetesb-2009#2",
+   "vunesp-cetesb-2009#14",
+   "vunesp-cetesb-2009#15"
+  ],
+  "fcc_hits": 39,
+  "cetesb_hits": 13
+ },
+ "lp-crase": {
+  "hits": 7,
+  "provas": 7,
+  "refs": [
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q15",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q3",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q11",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q9",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q18",
+   "FCC INSS 2012 (Técnico do Seguro Social) Q12",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q18"
+  ],
+  "ids": [
+   "fcc-trt4-2022#15",
+   "fcc-sabesp-2018#3",
+   "fcc-trt4-2015#11",
+   "fcc-metro-2014-aa#9",
+   "vunesp-cetesb-2013#18",
+   "fcc-inss-2012#12",
+   "vunesp-cetesb-2009#18"
+  ],
+  "fcc_hits": 5,
+  "cetesb_hits": 2
+ },
+ "lp-concordancia": {
+  "hits": 8,
+  "provas": 5,
+  "refs": [
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q13",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q5",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q10",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q6",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q20",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q10",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q13",
+   "FCC INSS 2012 (Técnico do Seguro Social) Q14"
+  ],
+  "ids": [
+   "fcc-trt4-2022#13",
+   "fcc-sabesp-2018#5",
+   "fcc-sabesp-2018#10",
+   "fcc-metro-2014-aa#6",
+   "fcc-metro-2014-aa#20",
+   "vunesp-cetesb-2013#10",
+   "vunesp-cetesb-2013#13",
+   "fcc-inss-2012#14"
+  ],
+  "fcc_hits": 6,
+  "cetesb_hits": 2
+ },
+ "lp-regencia": {
+  "hits": 8,
+  "provas": 6,
+  "refs": [
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q15",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q7",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q17",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q18",
+   "VUNESP CETESB 2013 (Escriturário) Q19",
+   "VUNESP CETESB 2013 (Escriturário) Q21",
+   "FCC INSS 2012 (Técnico do Seguro Social) Q13",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q13"
+  ],
+  "ids": [
+   "fcc-sabesp-2018#15",
+   "fcc-trt4-2015#7",
+   "fcc-metro-2014-aa#17",
+   "fcc-metro-2014-aa#18",
+   "vunesp-cetesb-2013-esc#19",
+   "vunesp-cetesb-2013-esc#21",
+   "fcc-inss-2012#13",
+   "vunesp-cetesb-2009#13"
+  ],
+  "fcc_hits": 5,
+  "cetesb_hits": 3
+ },
+ "lp-pontuacao": {
+  "hits": 9,
+  "provas": 8,
+  "refs": [
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q10",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q2",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q10",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q7",
+   "FCC Banco do Brasil 2013 (Escriturário) Q5",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q17",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q8",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q9",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q8"
+  ],
+  "ids": [
+   "fcc-manausprev-2021#10",
+   "fcc-sabesp-2018#2",
+   "fcc-cremesp-2016#10",
+   "fcc-metro-2014-aa#7",
+   "fcc-bb-2013#5",
+   "vunesp-cetesb-2013#17",
+   "fcc-trt4-2011#8",
+   "fcc-trt4-2011#9",
+   "vunesp-cetesb-2009#8"
+  ],
+  "fcc_hits": 7,
+  "cetesb_hits": 2
+ },
+ "lp-pronomes": {
+  "hits": 9,
+  "provas": 7,
+  "refs": [
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q12",
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q13",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q8",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q5",
+   "FCC Banco do Brasil 2013 (Escriturário) Q3",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q16",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q3",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q10",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q19"
+  ],
+  "ids": [
+   "fcc-trt4-2022#12",
+   "fcc-manausprev-2021#13",
+   "fcc-sabesp-2018#8",
+   "fcc-metro-2014-aa#5",
+   "fcc-bb-2013#3",
+   "vunesp-cetesb-2013#16",
+   "vunesp-cetesb-2009#3",
+   "vunesp-cetesb-2009#10",
+   "vunesp-cetesb-2009#19"
+  ],
+  "fcc_hits": 5,
+  "cetesb_hits": 4
+ },
+ "lp-reescrita": {
+  "hits": 15,
+  "provas": 6,
+  "refs": [
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q6",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q7",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q11",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q14",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q15",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q12",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q4",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q16",
+   "FCC Banco do Brasil 2013 (Escriturário) Q6",
+   "FCC Banco do Brasil 2013 (Escriturário) Q13",
+   "FCC Banco do Brasil 2013 (Escriturário) Q14",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q3",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q4",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q11",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q12"
+  ],
+  "ids": [
+   "fcc-sabesp-2018#6",
+   "fcc-sabesp-2018#7",
+   "fcc-cremesp-2016#11",
+   "fcc-cremesp-2016#14",
+   "fcc-cremesp-2016#15",
+   "fcc-trt4-2015#12",
+   "fcc-metro-2014-aa#4",
+   "fcc-metro-2014-aa#16",
+   "fcc-bb-2013#6",
+   "fcc-bb-2013#13",
+   "fcc-bb-2013#14",
+   "fcc-trt4-2011#3",
+   "fcc-trt4-2011#4",
+   "fcc-trt4-2011#11",
+   "fcc-trt4-2011#12"
+  ],
+  "fcc_hits": 15,
+  "cetesb_hits": 0
+ },
+ "lp-conectivos": {
+  "hits": 17,
+  "provas": 9,
+  "refs": [
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q4",
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q14",
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q15",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q4",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q6",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q9",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q2",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q8",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q10",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q19",
+   "FCC Banco do Brasil 2013 (Escriturário) Q15",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q9",
+   "VUNESP CETESB 2013 (Escriturário) Q20",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q5",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q7",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q11",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q17"
+  ],
+  "ids": [
+   "fcc-trt4-2022#4",
+   "fcc-manausprev-2021#14",
+   "fcc-manausprev-2021#15",
+   "fcc-sabesp-2018#4",
+   "fcc-cremesp-2016#6",
+   "fcc-cremesp-2016#9",
+   "fcc-metro-2014-aa#2",
+   "fcc-metro-2014-aa#8",
+   "fcc-metro-2014-aa#10",
+   "fcc-metro-2014-aa#19",
+   "fcc-bb-2013#15",
+   "vunesp-cetesb-2013#9",
+   "vunesp-cetesb-2013-esc#20",
+   "vunesp-cetesb-2009#5",
+   "vunesp-cetesb-2009#7",
+   "vunesp-cetesb-2009#11",
+   "vunesp-cetesb-2009#17"
+  ],
+  "fcc_hits": 11,
+  "cetesb_hits": 6
+ },
+ "lp-vozes-verbais": {
+  "hits": 6,
+  "provas": 6,
+  "refs": [
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q7",
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q8",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q11",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q7",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q3",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q3"
+  ],
+  "ids": [
+   "fcc-trt4-2022#7",
+   "fcc-manausprev-2021#8",
+   "fcc-sabesp-2018#11",
+   "fcc-cremesp-2016#7",
+   "fcc-trt4-2015#3",
+   "fcc-metro-2014-aa#3"
+  ],
+  "fcc_hits": 6,
+  "cetesb_hits": 0
+ },
+ "lp-tempos-modos": {
+  "hits": 8,
+  "provas": 7,
+  "refs": [
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q10",
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q6",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q14",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q8",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q13",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q10",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q9",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q20"
+  ],
+  "ids": [
+   "fcc-trt4-2022#10",
+   "fcc-manausprev-2021#6",
+   "fcc-sabesp-2018#14",
+   "fcc-cremesp-2016#8",
+   "fcc-metro-2014-aa#13",
+   "fcc-trt4-2011#10",
+   "vunesp-cetesb-2009#9",
+   "vunesp-cetesb-2009#20"
+  ],
+  "fcc_hits": 6,
+  "cetesb_hits": 2
+ },
+ "lp-semantica": {
+  "hits": 16,
+  "provas": 7,
+  "refs": [
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q5",
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q8",
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q9",
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q3",
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q4",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q3",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q5",
+   "FCC Banco do Brasil 2013 (Escriturário) Q4",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q5",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q7",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q8",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q14",
+   "FCC INSS 2012 (Técnico do Seguro Social) Q10",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q4",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q12",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q16"
+  ],
+  "ids": [
+   "fcc-trt4-2022#5",
+   "fcc-trt4-2022#8",
+   "fcc-trt4-2022#9",
+   "fcc-manausprev-2021#3",
+   "fcc-manausprev-2021#4",
+   "fcc-cremesp-2016#3",
+   "fcc-cremesp-2016#5",
+   "fcc-bb-2013#4",
+   "vunesp-cetesb-2013#5",
+   "vunesp-cetesb-2013#7",
+   "vunesp-cetesb-2013#8",
+   "vunesp-cetesb-2013#14",
+   "fcc-inss-2012#10",
+   "vunesp-cetesb-2009#4",
+   "vunesp-cetesb-2009#12",
+   "vunesp-cetesb-2009#16"
+  ],
+  "fcc_hits": 9,
+  "cetesb_hits": 7
+ },
+ "lp-morfossintaxe": {
+  "hits": 9,
+  "provas": 6,
+  "refs": [
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q1",
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q14",
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q5",
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q9",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q12",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q13",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q10",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q6",
+   "FCC INSS 2012 (Técnico do Seguro Social) Q11"
+  ],
+  "ids": [
+   "fcc-trt4-2022#1",
+   "fcc-trt4-2022#14",
+   "fcc-manausprev-2021#5",
+   "fcc-manausprev-2021#9",
+   "fcc-sabesp-2018#12",
+   "fcc-sabesp-2018#13",
+   "fcc-trt4-2015#10",
+   "vunesp-cetesb-2013#6",
+   "fcc-inss-2012#11"
+  ],
+  "fcc_hits": 8,
+  "cetesb_hits": 1
+ },
+ "lp-ortografia": {
+  "hits": 0,
+  "provas": 0,
+  "refs": [],
+  "ids": [],
+  "fcc_hits": 0,
+  "cetesb_hits": 0
+ },
+ "lp-formacao-palavras": {
+  "hits": 0,
+  "provas": 0,
+  "refs": [],
+  "ids": [],
+  "fcc_hits": 0,
+  "cetesb_hits": 0
+ },
+ "lp-discurso": {
+  "hits": 3,
+  "provas": 2,
+  "refs": [
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q6",
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q11",
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q7"
+  ],
+  "ids": [
+   "fcc-trt4-2022#6",
+   "fcc-trt4-2022#11",
+   "fcc-manausprev-2021#7"
+  ],
+  "fcc_hits": 3,
+  "cetesb_hits": 0
+ },
+ "mat-porcentagem": {
+  "hits": 20,
+  "provas": 10,
+  "refs": [
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q20",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q18",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q21",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q19",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q20",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q14",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q27",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q39",
+   "FCC Banco do Brasil 2013 (Escriturário) Q23",
+   "FCC Banco do Brasil 2013 (Escriturário) Q25",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q21",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q22",
+   "FCC INSS 2012 (Técnico do Seguro Social) Q16",
+   "FCC INSS 2012 (Técnico do Seguro Social) Q17",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q14",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q15",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q18",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q21",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q24",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q29"
+  ],
+  "ids": [
+   "fcc-manausprev-2021#20",
+   "fcc-sabesp-2018#18",
+   "fcc-sabesp-2018#21",
+   "fcc-cremesp-2016#19",
+   "fcc-cremesp-2016#20",
+   "fcc-trt4-2015#14",
+   "fcc-metro-2014-aa#27",
+   "fcc-metro-2014-aa#39",
+   "fcc-bb-2013#23",
+   "fcc-bb-2013#25",
+   "vunesp-cetesb-2013#21",
+   "vunesp-cetesb-2013#22",
+   "fcc-inss-2012#16",
+   "fcc-inss-2012#17",
+   "fcc-trt4-2011#14",
+   "fcc-trt4-2011#15",
+   "fcc-trt4-2011#18",
+   "vunesp-cetesb-2009#21",
+   "vunesp-cetesb-2009#24",
+   "vunesp-cetesb-2009#29"
+  ],
+  "fcc_hits": 15,
+  "cetesb_hits": 5
+ },
+ "mat-razao-proporcao": {
+  "hits": 13,
+  "provas": 8,
+  "refs": [
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q19",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q16",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q17",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q18",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q22",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q28",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q32",
+   "FCC Banco do Brasil 2013 (Escriturário) Q20",
+   "FCC Banco do Brasil 2013 (Escriturário) Q24",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q20",
+   "VUNESP CETESB 2013 (Escriturário) Q29",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q16",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q17"
+  ],
+  "ids": [
+   "fcc-manausprev-2021#19",
+   "fcc-sabesp-2018#16",
+   "fcc-cremesp-2016#17",
+   "fcc-cremesp-2016#18",
+   "fcc-cremesp-2016#22",
+   "fcc-metro-2014-aa#28",
+   "fcc-metro-2014-aa#32",
+   "fcc-bb-2013#20",
+   "fcc-bb-2013#24",
+   "vunesp-cetesb-2013#20",
+   "vunesp-cetesb-2013-esc#29",
+   "fcc-trt4-2011#16",
+   "fcc-trt4-2011#17"
+  ],
+  "fcc_hits": 11,
+  "cetesb_hits": 2
+ },
+ "mat-regra-tres": {
+  "hits": 4,
+  "provas": 4,
+  "refs": [
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q22",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q15",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q27",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q22"
+  ],
+  "ids": [
+   "fcc-sabesp-2018#22",
+   "fcc-trt4-2015#15",
+   "vunesp-cetesb-2013#27",
+   "vunesp-cetesb-2009#22"
+  ],
+  "fcc_hits": 2,
+  "cetesb_hits": 2
+ },
+ "mat-operacoes-racionais": {
+  "hits": 14,
+  "provas": 9,
+  "refs": [
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q18",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q20",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q22",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q23",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q24",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q25",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q29",
+   "FCC Metrô-SP 2014 (Oficial Logística Almoxarifado I) Q48",
+   "FCC Metrô-SP 2014 (Oficial Logística Almoxarifado I) Q49",
+   "FCC Banco do Brasil 2013 (Escriturário) Q19",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q19",
+   "VUNESP CETESB 2013 (Escriturário) Q46",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q13",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q30"
+  ],
+  "ids": [
+   "fcc-manausprev-2021#18",
+   "fcc-sabesp-2018#20",
+   "fcc-metro-2014-aa#22",
+   "fcc-metro-2014-aa#23",
+   "fcc-metro-2014-aa#24",
+   "fcc-metro-2014-aa#25",
+   "fcc-metro-2014-aa#29",
+   "fcc-metro-2014-almx#48",
+   "fcc-metro-2014-almx#49",
+   "fcc-bb-2013#19",
+   "vunesp-cetesb-2013#19",
+   "vunesp-cetesb-2013-esc#46",
+   "fcc-trt4-2011#13",
+   "vunesp-cetesb-2009#30"
+  ],
+  "fcc_hits": 11,
+  "cetesb_hits": 3
+ },
+ "mat-mmc-mdc": {
+  "hits": 6,
+  "provas": 5,
+  "refs": [
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q19",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q16",
+   "FCC Banco do Brasil 2013 (Escriturário) Q18",
+   "VUNESP CETESB 2013 (Escriturário) Q26",
+   "VUNESP CETESB 2013 (Escriturário) Q27",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q23"
+  ],
+  "ids": [
+   "fcc-sabesp-2018#19",
+   "fcc-cremesp-2016#16",
+   "fcc-bb-2013#18",
+   "vunesp-cetesb-2013-esc#26",
+   "vunesp-cetesb-2013-esc#27",
+   "vunesp-cetesb-2009#23"
+  ],
+  "fcc_hits": 3,
+  "cetesb_hits": 3
+ },
+ "mat-equacoes": {
+  "hits": 15,
+  "provas": 9,
+  "refs": [
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q17",
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q19",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q24",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q20",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q33",
+   "FCC Banco do Brasil 2013 (Escriturário) Q21",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q23",
+   "VUNESP CETESB 2013 (Escriturário) Q31",
+   "VUNESP CETESB 2013 (Escriturário) Q32",
+   "VUNESP CETESB 2013 (Escriturário) Q34",
+   "VUNESP CETESB 2013 (Escriturário) Q35",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q19",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q20",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q25",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q26"
+  ],
+  "ids": [
+   "fcc-trt4-2022#17",
+   "fcc-trt4-2022#19",
+   "fcc-cremesp-2016#24",
+   "fcc-trt4-2015#20",
+   "fcc-metro-2014-aa#33",
+   "fcc-bb-2013#21",
+   "vunesp-cetesb-2013#23",
+   "vunesp-cetesb-2013-esc#31",
+   "vunesp-cetesb-2013-esc#32",
+   "vunesp-cetesb-2013-esc#34",
+   "vunesp-cetesb-2013-esc#35",
+   "fcc-trt4-2011#19",
+   "fcc-trt4-2011#20",
+   "vunesp-cetesb-2009#25",
+   "vunesp-cetesb-2009#26"
+  ],
+  "fcc_hits": 8,
+  "cetesb_hits": 7
+ },
+ "mat-medidas": {
+  "hits": 8,
+  "provas": 3,
+  "refs": [
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q21",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q26",
+   "FCC Metrô-SP 2014 (Oficial Logística Almoxarifado I) Q45",
+   "FCC Metrô-SP 2014 (Oficial Logística Almoxarifado I) Q46",
+   "FCC Metrô-SP 2014 (Oficial Logística Almoxarifado I) Q47",
+   "FCC Metrô-SP 2014 (Oficial Logística Almoxarifado I) Q50",
+   "FCC Metrô-SP 2014 (Oficial Logística Almoxarifado I) Q51",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q24"
+  ],
+  "ids": [
+   "fcc-metro-2014-aa#21",
+   "fcc-metro-2014-aa#26",
+   "fcc-metro-2014-almx#45",
+   "fcc-metro-2014-almx#46",
+   "fcc-metro-2014-almx#47",
+   "fcc-metro-2014-almx#50",
+   "fcc-metro-2014-almx#51",
+   "vunesp-cetesb-2013#24"
+  ],
+  "fcc_hits": 7,
+  "cetesb_hits": 1
+ },
+ "mat-tabelas-graficos": {
+  "hits": 5,
+  "provas": 5,
+  "refs": [
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q17",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q35",
+   "FCC Banco do Brasil 2013 (Escriturário) Q22",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q26",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q27"
+  ],
+  "ids": [
+   "fcc-manausprev-2021#17",
+   "fcc-metro-2014-aa#35",
+   "fcc-bb-2013#22",
+   "vunesp-cetesb-2013#26",
+   "vunesp-cetesb-2009#27"
+  ],
+  "fcc_hits": 3,
+  "cetesb_hits": 2
+ },
+ "rl-sequencias": {
+  "hits": 5,
+  "provas": 4,
+  "refs": [
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q16",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q19",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q37",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q38",
+   "VUNESP CETESB 2013 (Escriturário) Q43"
+  ],
+  "ids": [
+   "fcc-trt4-2022#16",
+   "fcc-trt4-2015#19",
+   "fcc-metro-2014-aa#37",
+   "fcc-metro-2014-aa#38",
+   "vunesp-cetesb-2013-esc#43"
+  ],
+  "fcc_hits": 4,
+  "cetesb_hits": 1
+ },
+ "rl-logica-argumentacao": {
+  "hits": 14,
+  "provas": 6,
+  "refs": [
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q18",
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q20",
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q16",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q27",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q28",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q30",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q13",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q17",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q18",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q30",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q34",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q36",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q40",
+   "FCC INSS 2012 (Técnico do Seguro Social) Q15"
+  ],
+  "ids": [
+   "fcc-trt4-2022#18",
+   "fcc-trt4-2022#20",
+   "fcc-manausprev-2021#16",
+   "fcc-cremesp-2016#27",
+   "fcc-cremesp-2016#28",
+   "fcc-cremesp-2016#30",
+   "fcc-trt4-2015#13",
+   "fcc-trt4-2015#17",
+   "fcc-trt4-2015#18",
+   "fcc-metro-2014-aa#30",
+   "fcc-metro-2014-aa#34",
+   "fcc-metro-2014-aa#36",
+   "fcc-metro-2014-aa#40",
+   "fcc-inss-2012#15"
+  ],
+  "fcc_hits": 14,
+  "cetesb_hits": 0
+ },
+ "rl-diagramas": {
+  "hits": 1,
+  "provas": 1,
+  "refs": [
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q31"
+  ],
+  "ids": [
+   "fcc-metro-2014-aa#31"
+  ],
+  "fcc_hits": 1,
+  "cetesb_hits": 0
+ },
+ "rl-regressao": {
+  "hits": 0,
+  "provas": 0,
+  "refs": [],
+  "ids": [],
+  "fcc_hits": 0,
+  "cetesb_hits": 0
+ },
+ "inf-excel": {
+  "hits": 5,
+  "provas": 3,
+  "refs": [
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q26",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q27",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior (Secretaria)) Q56",
+   "FCC Banco do Brasil 2013 (Escriturário) Q17",
+   "FCC Banco do Brasil 2013 (Escriturário) Q50"
+  ],
+  "ids": [
+   "fcc-sabesp-2018#26",
+   "fcc-sabesp-2018#27",
+   "fcc-metro-2014-sec#56",
+   "fcc-bb-2013#17",
+   "fcc-bb-2013#50"
+  ],
+  "fcc_hits": 5,
+  "cetesb_hits": 0
+ },
+ "inf-word": {
+  "hits": 11,
+  "provas": 7,
+  "refs": [
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q25",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q37",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q38",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q42",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q28",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q29",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior (Secretaria)) Q57",
+   "FCC Banco do Brasil 2013 (Escriturário) Q49",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q29",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q31",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q32"
+  ],
+  "ids": [
+   "fcc-sabesp-2018#25",
+   "fcc-cremesp-2016#37",
+   "fcc-cremesp-2016#38",
+   "fcc-cremesp-2016#42",
+   "fcc-trt4-2015#28",
+   "fcc-trt4-2015#29",
+   "fcc-metro-2014-sec#57",
+   "fcc-bb-2013#49",
+   "fcc-trt4-2011#29",
+   "vunesp-cetesb-2009#31",
+   "vunesp-cetesb-2009#32"
+  ],
+  "fcc_hits": 9,
+  "cetesb_hits": 2
+ },
+ "inf-windows": {
+  "hits": 11,
+  "provas": 6,
+  "refs": [
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q23",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q24",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q35",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q36",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q44",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q46",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q27",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q30",
+   "FCC Banco do Brasil 2013 (Escriturário) Q52",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q29",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q30"
+  ],
+  "ids": [
+   "fcc-sabesp-2018#23",
+   "fcc-sabesp-2018#24",
+   "fcc-cremesp-2016#35",
+   "fcc-cremesp-2016#36",
+   "fcc-cremesp-2016#44",
+   "fcc-cremesp-2016#46",
+   "fcc-trt4-2015#27",
+   "fcc-trt4-2015#30",
+   "fcc-bb-2013#52",
+   "vunesp-cetesb-2013#29",
+   "fcc-trt4-2011#30"
+  ],
+  "fcc_hits": 10,
+  "cetesb_hits": 1
+ },
+ "inf-seguranca": {
+  "hits": 6,
+  "provas": 3,
+  "refs": [
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q28",
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q29",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q31",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q34",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q37",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q38"
+  ],
+  "ids": [
+   "fcc-trt4-2022#28",
+   "fcc-trt4-2022#29",
+   "fcc-cremesp-2016#31",
+   "fcc-cremesp-2016#34",
+   "vunesp-cetesb-2013#37",
+   "vunesp-cetesb-2013#38"
+  ],
+  "fcc_hits": 4,
+  "cetesb_hits": 2
+ },
+ "inf-internet-email": {
+  "hits": 11,
+  "provas": 6,
+  "refs": [
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q33",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q43",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q45",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q48",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q26",
+   "FCC Banco do Brasil 2013 (Escriturário) Q51",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q35",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q36",
+   "VUNESP CETESB 2013 (Técnico Administrativo) Q42",
+   "FCC INSS 2012 (Técnico do Seguro Social) Q18",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q28"
+  ],
+  "ids": [
+   "fcc-cremesp-2016#33",
+   "fcc-cremesp-2016#43",
+   "fcc-cremesp-2016#45",
+   "fcc-cremesp-2016#48",
+   "fcc-trt4-2015#26",
+   "fcc-bb-2013#51",
+   "vunesp-cetesb-2013#35",
+   "vunesp-cetesb-2013#36",
+   "vunesp-cetesb-2013#42",
+   "fcc-inss-2012#18",
+   "fcc-trt4-2011#28"
+  ],
+  "fcc_hits": 8,
+  "cetesb_hits": 3
+ },
+ "inf-nuvem-colaboracao": {
+  "hits": 1,
+  "provas": 1,
+  "refs": [
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q49"
+  ],
+  "ids": [
+   "fcc-cremesp-2016#49"
+  ],
+  "fcc_hits": 1,
+  "cetesb_hits": 0
+ },
+ "inf-ia": {
+  "hits": 0,
+  "provas": 0,
+  "refs": [],
+  "ids": [],
+  "fcc_hits": 0,
+  "cetesb_hits": 0
+ },
+ "inf-powerpoint": {
+  "hits": 1,
+  "provas": 1,
+  "refs": [
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q39"
+  ],
+  "ids": [
+   "vunesp-cetesb-2009#39"
+  ],
+  "fcc_hits": 0,
+  "cetesb_hits": 1
+ },
+ "inf-hardware-software": {
+  "hits": 7,
+  "provas": 4,
+  "refs": [
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q32",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q41",
+   "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q47",
+   "FCC Banco do Brasil 2013 (Escriturário) Q53",
+   "FCC INSS 2012 (Técnico do Seguro Social) Q19",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q26",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q27"
+  ],
+  "ids": [
+   "fcc-cremesp-2016#32",
+   "fcc-cremesp-2016#41",
+   "fcc-cremesp-2016#47",
+   "fcc-bb-2013#53",
+   "fcc-inss-2012#19",
+   "fcc-trt4-2011#26",
+   "fcc-trt4-2011#27"
+  ],
+  "fcc_hits": 7,
+  "cetesb_hits": 0
+ },
+ "nap-principios": {
+  "hits": 1,
+  "provas": 1,
+  "refs": [
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q34"
+  ],
+  "ids": [
+   "fcc-trt4-2022#34"
+  ],
+  "fcc_hits": 1,
+  "cetesb_hits": 0
+ },
+ "nap-estrutura-organizacional": {
+  "hits": 5,
+  "provas": 5,
+  "refs": [
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q35",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q36",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q35",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q31",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q42"
+  ],
+  "ids": [
+   "fcc-trt4-2022#35",
+   "fcc-sabesp-2018#36",
+   "fcc-trt4-2015#35",
+   "fcc-trt4-2011#31",
+   "vunesp-cetesb-2009#42"
+  ],
+  "fcc_hits": 4,
+  "cetesb_hits": 1
+ },
+ "nap-processo-organizacional": {
+  "hits": 0,
+  "provas": 0,
+  "refs": [],
+  "ids": [],
+  "fcc_hits": 0,
+  "cetesb_hits": 0
+ },
+ "nap-motivacao-lideranca": {
+  "hits": 3,
+  "provas": 1,
+  "refs": [
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q26",
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q28",
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q39"
+  ],
+  "ids": [
+   "fcc-manausprev-2021#26",
+   "fcc-manausprev-2021#28",
+   "fcc-manausprev-2021#39"
+  ],
+  "fcc_hits": 3,
+  "cetesb_hits": 0
+ },
+ "nap-teorias-organizacoes": {
+  "hits": 0,
+  "provas": 0,
+  "refs": [],
+  "ids": [],
+  "fcc_hits": 0,
+  "cetesb_hits": 0
+ },
+ "nap-gestao-publica-privada": {
+  "hits": 2,
+  "provas": 2,
+  "refs": [
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q31",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q31"
+  ],
+  "ids": [
+   "fcc-trt4-2022#31",
+   "fcc-sabesp-2018#31"
+  ],
+  "fcc_hits": 2,
+  "cetesb_hits": 0
+ },
+ "nap-qualidade": {
+  "hits": 6,
+  "provas": 4,
+  "refs": [
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q33",
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q36",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q37",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q31",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q36",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q36"
+  ],
+  "ids": [
+   "fcc-trt4-2022#33",
+   "fcc-trt4-2022#36",
+   "fcc-sabesp-2018#37",
+   "fcc-trt4-2015#31",
+   "fcc-trt4-2015#36",
+   "fcc-trt4-2011#36"
+  ],
+  "fcc_hits": 6,
+  "cetesb_hits": 0
+ },
+ "nap-planejamento-niveis": {
+  "hits": 2,
+  "provas": 2,
+  "refs": [
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q32",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q32"
+  ],
+  "ids": [
+   "fcc-trt4-2022#32",
+   "fcc-trt4-2015#32"
+  ],
+  "fcc_hits": 2,
+  "cetesb_hits": 0
+ },
+ "nap-desempenho": {
+  "hits": 3,
+  "provas": 2,
+  "refs": [
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q24",
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q37",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q32"
+  ],
+  "ids": [
+   "fcc-manausprev-2021#24",
+   "fcc-manausprev-2021#37",
+   "fcc-trt4-2011#32"
+  ],
+  "fcc_hits": 3,
+  "cetesb_hits": 0
+ },
+ "nap-processos-projetos": {
+  "hits": 10,
+  "provas": 5,
+  "refs": [
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q29",
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q30",
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q35",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q46",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q47",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q48",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q33",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q34",
+   "VUNESP CETESB 2013 (Técnico Administrativo (Secretária/o)) Q43",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q33"
+  ],
+  "ids": [
+   "fcc-manausprev-2021#29",
+   "fcc-manausprev-2021#30",
+   "fcc-manausprev-2021#35",
+   "fcc-sabesp-2018#46",
+   "fcc-sabesp-2018#47",
+   "fcc-sabesp-2018#48",
+   "fcc-trt4-2015#33",
+   "fcc-trt4-2015#34",
+   "vunesp-cetesb-2013-sec#43",
+   "fcc-trt4-2011#33"
+  ],
+  "fcc_hits": 9,
+  "cetesb_hits": 1
+ },
+ "nap-decisao": {
+  "hits": 1,
+  "provas": 1,
+  "refs": [
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q31"
+  ],
+  "ids": [
+   "fcc-manausprev-2021#31"
+  ],
+  "fcc_hits": 1,
+  "cetesb_hits": 0
+ },
+ "nap-comunicacao-redes": {
+  "hits": 0,
+  "provas": 0,
+  "refs": [],
+  "ids": [],
+  "fcc_hits": 0,
+  "cetesb_hits": 0
+ },
+ "dad-organizacao": {
+  "hits": 0,
+  "provas": 0,
+  "refs": [],
+  "ids": [],
+  "fcc_hits": 0,
+  "cetesb_hits": 0
+ },
+ "dad-indireta": {
+  "hits": 1,
+  "provas": 1,
+  "refs": [
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q45"
+  ],
+  "ids": [
+   "fcc-manausprev-2021#45"
+  ],
+  "fcc_hits": 1,
+  "cetesb_hits": 0
+ },
+ "dad-atos": {
+  "hits": 3,
+  "provas": 2,
+  "refs": [
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q47",
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q48",
+   "FCC INSS 2012 (Técnico do Seguro Social) Q8"
+  ],
+  "ids": [
+   "fcc-manausprev-2021#47",
+   "fcc-manausprev-2021#48",
+   "fcc-inss-2012#8"
+  ],
+  "fcc_hits": 3,
+  "cetesb_hits": 0
+ },
+ "dad-principios": {
+  "hits": 1,
+  "provas": 1,
+  "refs": [
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q24"
+  ],
+  "ids": [
+   "fcc-trt4-2015#24"
+  ],
+  "fcc_hits": 1,
+  "cetesb_hits": 0
+ },
+ "dad-poderes": {
+  "hits": 1,
+  "provas": 1,
+  "refs": [
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q23"
+  ],
+  "ids": [
+   "fcc-trt4-2015#23"
+  ],
+  "fcc_hits": 1,
+  "cetesb_hits": 0
+ },
+ "dad-agentes": {
+  "hits": 11,
+  "provas": 4,
+  "refs": [
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q22",
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q23",
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q24",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q21",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q22",
+   "FCC INSS 2012 (Técnico do Seguro Social) Q5",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q21",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q22",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q23",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q24",
+   "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q25"
+  ],
+  "ids": [
+   "fcc-trt4-2022#22",
+   "fcc-trt4-2022#23",
+   "fcc-trt4-2022#24",
+   "fcc-trt4-2015#21",
+   "fcc-trt4-2015#22",
+   "fcc-inss-2012#5",
+   "fcc-trt4-2011#21",
+   "fcc-trt4-2011#22",
+   "fcc-trt4-2011#23",
+   "fcc-trt4-2011#24",
+   "fcc-trt4-2011#25"
+  ],
+  "fcc_hits": 11,
+  "cetesb_hits": 0
+ },
+ "tga-abordagens": {
+  "hits": 3,
+  "provas": 1,
+  "refs": [
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q21",
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q22",
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q38"
+  ],
+  "ids": [
+   "fcc-manausprev-2021#21",
+   "fcc-manausprev-2021#22",
+   "fcc-manausprev-2021#38"
+  ],
+  "fcc_hits": 3,
+  "cetesb_hits": 0
+ },
+ "tga-funcoes": {
+  "hits": 3,
+  "provas": 2,
+  "refs": [
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q23",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q32",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q34"
+  ],
+  "ids": [
+   "fcc-manausprev-2021#23",
+   "fcc-sabesp-2018#32",
+   "fcc-sabesp-2018#34"
+  ],
+  "fcc_hits": 3,
+  "cetesb_hits": 0
+ },
+ "tga-tipos-org": {
+  "hits": 1,
+  "provas": 1,
+  "refs": [
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q41"
+  ],
+  "ids": [
+   "vunesp-cetesb-2009#41"
+  ],
+  "fcc_hits": 0,
+  "cetesb_hits": 1
+ },
+ "ges-fundamentos": {
+  "hits": 2,
+  "provas": 1,
+  "refs": [
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q32",
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q33"
+  ],
+  "ids": [
+   "fcc-manausprev-2021#32",
+   "fcc-manausprev-2021#33"
+  ],
+  "fcc_hits": 2,
+  "cetesb_hits": 0
+ },
+ "ges-5ps": {
+  "hits": 0,
+  "provas": 0,
+  "refs": [],
+  "ids": [],
+  "fcc_hits": 0,
+  "cetesb_hits": 0
+ },
+ "ges-escolas": {
+  "hits": 0,
+  "provas": 0,
+  "refs": [],
+  "ids": [],
+  "fcc_hits": 0,
+  "cetesb_hits": 0
+ },
+ "ges-abordagens": {
+  "hits": 3,
+  "provas": 2,
+  "refs": [
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q34",
+   "FCC Banco do Brasil 2013 (Escriturário) Q45",
+   "FCC Banco do Brasil 2013 (Escriturário) Q46"
+  ],
+  "ids": [
+   "fcc-manausprev-2021#34",
+   "fcc-bb-2013#45",
+   "fcc-bb-2013#46"
+  ],
+  "fcc_hits": 3,
+  "cetesb_hits": 0
+ },
+ "gpe-recrutamento-selecao": {
+  "hits": 2,
+  "provas": 1,
+  "refs": [
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q38",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q39"
+  ],
+  "ids": [
+   "fcc-sabesp-2018#38",
+   "fcc-sabesp-2018#39"
+  ],
+  "fcc_hits": 2,
+  "cetesb_hits": 0
+ },
+ "gpe-treinamento": {
+  "hits": 1,
+  "provas": 1,
+  "refs": [
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q45"
+  ],
+  "ids": [
+   "fcc-sabesp-2018#45"
+  ],
+  "fcc_hits": 1,
+  "cetesb_hits": 0
+ },
+ "gpe-conceitos-fases": {
+  "hits": 3,
+  "provas": 3,
+  "refs": [
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q36",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q35",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior (Secretaria)) Q60"
+  ],
+  "ids": [
+   "fcc-manausprev-2021#36",
+   "fcc-sabesp-2018#35",
+   "fcc-metro-2014-sec#60"
+  ],
+  "fcc_hits": 3,
+  "cetesb_hits": 0
+ },
+ "gpe-cargos-salarios": {
+  "hits": 1,
+  "provas": 1,
+  "refs": [
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q50"
+  ],
+  "ids": [
+   "fcc-sabesp-2018#50"
+  ],
+  "fcc_hits": 1,
+  "cetesb_hits": 0
+ },
+ "gpe-qvt": {
+  "hits": 0,
+  "provas": 0,
+  "refs": [],
+  "ids": [],
+  "fcc_hits": 0,
+  "cetesb_hits": 0
+ },
+ "cor-cultura": {
+  "hits": 3,
+  "provas": 3,
+  "refs": [
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q25",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q41",
+   "FCC Banco do Brasil 2013 (Escriturário) Q32"
+  ],
+  "ids": [
+   "fcc-manausprev-2021#25",
+   "fcc-sabesp-2018#41",
+   "fcc-bb-2013#32"
+  ],
+  "fcc_hits": 3,
+  "cetesb_hits": 0
+ },
+ "cor-clima": {
+  "hits": 1,
+  "provas": 1,
+  "refs": [
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q40"
+  ],
+  "ids": [
+   "fcc-sabesp-2018#40"
+  ],
+  "fcc_hits": 1,
+  "cetesb_hits": 0
+ },
+ "cor-percepcao-decisao": {
+  "hits": 0,
+  "provas": 0,
+  "refs": [],
+  "ids": [],
+  "fcc_hits": 0,
+  "cetesb_hits": 0
+ },
+ "cor-atitudes-satisfacao": {
+  "hits": 0,
+  "provas": 0,
+  "refs": [],
+  "ids": [],
+  "fcc_hits": 0,
+  "cetesb_hits": 0
+ },
+ "cor-conceitos": {
+  "hits": 4,
+  "provas": 3,
+  "refs": [
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q27",
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q40",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q49",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior (Secretaria)) Q59"
+  ],
+  "ids": [
+   "fcc-manausprev-2021#27",
+   "fcc-manausprev-2021#40",
+   "fcc-sabesp-2018#49",
+   "fcc-metro-2014-sec#59"
+  ],
+  "fcc_hits": 4,
+  "cetesb_hits": 0
+ },
+ "aml-estoques": {
+  "hits": 0,
+  "provas": 0,
+  "refs": [],
+  "ids": [],
+  "fcc_hits": 0,
+  "cetesb_hits": 0
+ },
+ "aml-curva-abc": {
+  "hits": 1,
+  "provas": 1,
+  "refs": [
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q39"
+  ],
+  "ids": [
+   "fcc-trt4-2022#39"
+  ],
+  "fcc_hits": 1,
+  "cetesb_hits": 0
+ },
+ "aml-almoxarifado": {
+  "hits": 6,
+  "provas": 1,
+  "refs": [
+   "FCC Metrô-SP 2014 (Oficial Logística Almoxarifado I) Q31",
+   "FCC Metrô-SP 2014 (Oficial Logística Almoxarifado I) Q32",
+   "FCC Metrô-SP 2014 (Oficial Logística Almoxarifado I) Q35",
+   "FCC Metrô-SP 2014 (Oficial Logística Almoxarifado I) Q36",
+   "FCC Metrô-SP 2014 (Oficial Logística Almoxarifado I) Q38",
+   "FCC Metrô-SP 2014 (Oficial Logística Almoxarifado I) Q54"
+  ],
+  "ids": [
+   "fcc-metro-2014-almx#31",
+   "fcc-metro-2014-almx#32",
+   "fcc-metro-2014-almx#35",
+   "fcc-metro-2014-almx#36",
+   "fcc-metro-2014-almx#38",
+   "fcc-metro-2014-almx#54"
+  ],
+  "fcc_hits": 6,
+  "cetesb_hits": 0
+ },
+ "aml-compras": {
+  "hits": 2,
+  "provas": 1,
+  "refs": [
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q43",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q44"
+  ],
+  "ids": [
+   "vunesp-cetesb-2009#43",
+   "vunesp-cetesb-2009#44"
+  ],
+  "fcc_hits": 0,
+  "cetesb_hits": 2
+ },
+ "aml-transportes": {
+  "hits": 0,
+  "provas": 0,
+  "refs": [],
+  "ids": [],
+  "fcc_hits": 0,
+  "cetesb_hits": 0
+ },
+ "ctr-licitacoes": {
+  "hits": 4,
+  "provas": 4,
+  "refs": [
+   "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q25",
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q44",
+   "FCC TRT-4 (RS) 2015 (Técnico Judiciário – Área Administrativa) Q40",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q45"
+  ],
+  "ids": [
+   "fcc-trt4-2022#25",
+   "fcc-sabesp-2018#44",
+   "fcc-trt4-2015#40",
+   "vunesp-cetesb-2009#45"
+  ],
+  "fcc_hits": 3,
+  "cetesb_hits": 1
+ },
+ "ctr-contratos": {
+  "hits": 2,
+  "provas": 2,
+  "refs": [
+   "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q46",
+   "VUNESP CETESB 2009 (Técnico Administrativo) Q46"
+  ],
+  "ids": [
+   "fcc-manausprev-2021#46",
+   "vunesp-cetesb-2009#46"
+  ],
+  "fcc_hits": 1,
+  "cetesb_hits": 1
+ },
+ "ctr-sancoes-fiscalizacao": {
+  "hits": 0,
+  "provas": 0,
+  "refs": [],
+  "ids": [],
+  "fcc_hits": 0,
+  "cetesb_hits": 0
+ },
+ "eti-servico-publico": {
+  "hits": 4,
+  "provas": 3,
+  "refs": [
+   "FCC SABESP 2018 (Técnico em Gestão 01) Q33",
+   "FCC Banco do Brasil 2013 (Escriturário) Q34",
+   "FCC INSS 2012 (Técnico do Seguro Social) Q1",
+   "FCC INSS 2012 (Técnico do Seguro Social) Q2"
+  ],
+  "ids": [
+   "fcc-sabesp-2018#33",
+   "fcc-bb-2013#34",
+   "fcc-inss-2012#1",
+   "fcc-inss-2012#2"
+  ],
+  "fcc_hits": 4,
+  "cetesb_hits": 0
+ }
+}

@@ -1,0 +1,2666 @@
+{
+ "fcc-trt4-2022#1": {
+  "topic": "lp-morfossintaxe",
+  "note": null
+ },
+ "fcc-trt4-2022#2": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-trt4-2022#3": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-trt4-2022#4": {
+  "topic": "lp-conectivos",
+  "note": null
+ },
+ "fcc-trt4-2022#5": {
+  "topic": "lp-semantica",
+  "note": null
+ },
+ "fcc-trt4-2022#6": {
+  "topic": "lp-discurso",
+  "note": null
+ },
+ "fcc-trt4-2022#7": {
+  "topic": "lp-vozes-verbais",
+  "note": null
+ },
+ "fcc-trt4-2022#8": {
+  "topic": "lp-semantica",
+  "note": null
+ },
+ "fcc-trt4-2022#9": {
+  "topic": "lp-semantica",
+  "note": null
+ },
+ "fcc-trt4-2022#10": {
+  "topic": "lp-tempos-modos",
+  "note": null
+ },
+ "fcc-trt4-2022#11": {
+  "topic": "lp-discurso",
+  "note": null
+ },
+ "fcc-trt4-2022#12": {
+  "topic": "lp-pronomes",
+  "note": null
+ },
+ "fcc-trt4-2022#13": {
+  "topic": "lp-concordancia",
+  "note": null
+ },
+ "fcc-trt4-2022#14": {
+  "topic": "lp-morfossintaxe",
+  "note": null
+ },
+ "fcc-trt4-2022#15": {
+  "topic": "lp-crase",
+  "note": null
+ },
+ "fcc-trt4-2022#16": {
+  "topic": "rl-sequencias",
+  "note": null
+ },
+ "fcc-trt4-2022#17": {
+  "topic": "mat-equacoes",
+  "note": null
+ },
+ "fcc-trt4-2022#18": {
+  "topic": "rl-logica-argumentacao",
+  "note": null
+ },
+ "fcc-trt4-2022#19": {
+  "topic": "mat-equacoes",
+  "note": null
+ },
+ "fcc-trt4-2022#20": {
+  "topic": "rl-logica-argumentacao",
+  "note": null
+ },
+ "fcc-trt4-2022#21": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2022#22": {
+  "topic": "dad-agentes",
+  "note": "Lei 8.112/1990 (servidor federal, correlata)"
+ },
+ "fcc-trt4-2022#23": {
+  "topic": "dad-agentes",
+  "note": "Lei 8.112/1990 (correlata)"
+ },
+ "fcc-trt4-2022#24": {
+  "topic": "dad-agentes",
+  "note": "Lei 8.112/1990 (correlata)"
+ },
+ "fcc-trt4-2022#25": {
+  "topic": "ctr-licitacoes",
+  "note": "Lei 14.133/2021 (correlata à 13.303)"
+ },
+ "fcc-trt4-2022#26": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2022#27": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2022#28": {
+  "topic": "inf-seguranca",
+  "note": null
+ },
+ "fcc-trt4-2022#29": {
+  "topic": "inf-seguranca",
+  "note": null
+ },
+ "fcc-trt4-2022#30": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2022#31": {
+  "topic": "nap-gestao-publica-privada",
+  "note": null
+ },
+ "fcc-trt4-2022#32": {
+  "topic": "nap-planejamento-niveis",
+  "note": null
+ },
+ "fcc-trt4-2022#33": {
+  "topic": "nap-qualidade",
+  "note": null
+ },
+ "fcc-trt4-2022#34": {
+  "topic": "nap-principios",
+  "note": null
+ },
+ "fcc-trt4-2022#35": {
+  "topic": "nap-estrutura-organizacional",
+  "note": null
+ },
+ "fcc-trt4-2022#36": {
+  "topic": "nap-qualidade",
+  "note": null
+ },
+ "fcc-trt4-2022#37": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2022#38": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2022#39": {
+  "topic": "aml-curva-abc",
+  "note": null
+ },
+ "fcc-trt4-2022#40": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2022#41": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2022#42": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2022#43": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2022#44": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2022#45": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-manausprev-2021#1": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-manausprev-2021#2": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-manausprev-2021#3": {
+  "topic": "lp-semantica",
+  "note": null
+ },
+ "fcc-manausprev-2021#4": {
+  "topic": "lp-semantica",
+  "note": null
+ },
+ "fcc-manausprev-2021#5": {
+  "topic": "lp-morfossintaxe",
+  "note": null
+ },
+ "fcc-manausprev-2021#6": {
+  "topic": "lp-tempos-modos",
+  "note": null
+ },
+ "fcc-manausprev-2021#7": {
+  "topic": "lp-discurso",
+  "note": null
+ },
+ "fcc-manausprev-2021#8": {
+  "topic": "lp-vozes-verbais",
+  "note": null
+ },
+ "fcc-manausprev-2021#9": {
+  "topic": "lp-morfossintaxe",
+  "note": null
+ },
+ "fcc-manausprev-2021#10": {
+  "topic": "lp-pontuacao",
+  "note": null
+ },
+ "fcc-manausprev-2021#11": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-manausprev-2021#12": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-manausprev-2021#13": {
+  "topic": "lp-pronomes",
+  "note": null
+ },
+ "fcc-manausprev-2021#14": {
+  "topic": "lp-conectivos",
+  "note": null
+ },
+ "fcc-manausprev-2021#15": {
+  "topic": "lp-conectivos",
+  "note": null
+ },
+ "fcc-manausprev-2021#16": {
+  "topic": "rl-logica-argumentacao",
+  "note": null
+ },
+ "fcc-manausprev-2021#17": {
+  "topic": "mat-tabelas-graficos",
+  "note": null
+ },
+ "fcc-manausprev-2021#18": {
+  "topic": "mat-operacoes-racionais",
+  "note": null
+ },
+ "fcc-manausprev-2021#19": {
+  "topic": "mat-razao-proporcao",
+  "note": null
+ },
+ "fcc-manausprev-2021#20": {
+  "topic": "mat-porcentagem",
+  "note": null
+ },
+ "fcc-manausprev-2021#21": {
+  "topic": "tga-abordagens",
+  "note": null
+ },
+ "fcc-manausprev-2021#22": {
+  "topic": "tga-abordagens",
+  "note": null
+ },
+ "fcc-manausprev-2021#23": {
+  "topic": "tga-funcoes",
+  "note": null
+ },
+ "fcc-manausprev-2021#24": {
+  "topic": "nap-desempenho",
+  "note": null
+ },
+ "fcc-manausprev-2021#25": {
+  "topic": "cor-cultura",
+  "note": null
+ },
+ "fcc-manausprev-2021#26": {
+  "topic": "nap-motivacao-lideranca",
+  "note": null
+ },
+ "fcc-manausprev-2021#27": {
+  "topic": "cor-conceitos",
+  "note": null
+ },
+ "fcc-manausprev-2021#28": {
+  "topic": "nap-motivacao-lideranca",
+  "note": null
+ },
+ "fcc-manausprev-2021#29": {
+  "topic": "nap-processos-projetos",
+  "note": null
+ },
+ "fcc-manausprev-2021#30": {
+  "topic": "nap-processos-projetos",
+  "note": null
+ },
+ "fcc-manausprev-2021#31": {
+  "topic": "nap-decisao",
+  "note": null
+ },
+ "fcc-manausprev-2021#32": {
+  "topic": "ges-fundamentos",
+  "note": null
+ },
+ "fcc-manausprev-2021#33": {
+  "topic": "ges-fundamentos",
+  "note": null
+ },
+ "fcc-manausprev-2021#34": {
+  "topic": "ges-abordagens",
+  "note": null
+ },
+ "fcc-manausprev-2021#35": {
+  "topic": "nap-processos-projetos",
+  "note": null
+ },
+ "fcc-manausprev-2021#36": {
+  "topic": "gpe-conceitos-fases",
+  "note": null
+ },
+ "fcc-manausprev-2021#37": {
+  "topic": "nap-desempenho",
+  "note": null
+ },
+ "fcc-manausprev-2021#38": {
+  "topic": "tga-abordagens",
+  "note": null
+ },
+ "fcc-manausprev-2021#39": {
+  "topic": "nap-motivacao-lideranca",
+  "note": null
+ },
+ "fcc-manausprev-2021#40": {
+  "topic": "cor-conceitos",
+  "note": null
+ },
+ "fcc-manausprev-2021#41": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-manausprev-2021#42": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-manausprev-2021#43": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-manausprev-2021#44": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-manausprev-2021#45": {
+  "topic": "dad-indireta",
+  "note": null
+ },
+ "fcc-manausprev-2021#46": {
+  "topic": "ctr-contratos",
+  "note": "Lei 14.133/2021 (correlata à 13.303)"
+ },
+ "fcc-manausprev-2021#47": {
+  "topic": "dad-atos",
+  "note": null
+ },
+ "fcc-manausprev-2021#48": {
+  "topic": "dad-atos",
+  "note": null
+ },
+ "fcc-cremesp-2016#1": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-cremesp-2016#2": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-cremesp-2016#3": {
+  "topic": "lp-semantica",
+  "note": null
+ },
+ "fcc-cremesp-2016#4": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-cremesp-2016#5": {
+  "topic": "lp-semantica",
+  "note": null
+ },
+ "fcc-cremesp-2016#6": {
+  "topic": "lp-conectivos",
+  "note": null
+ },
+ "fcc-cremesp-2016#7": {
+  "topic": "lp-vozes-verbais",
+  "note": null
+ },
+ "fcc-cremesp-2016#8": {
+  "topic": "lp-tempos-modos",
+  "note": null
+ },
+ "fcc-cremesp-2016#9": {
+  "topic": "lp-conectivos",
+  "note": null
+ },
+ "fcc-cremesp-2016#10": {
+  "topic": "lp-pontuacao",
+  "note": null
+ },
+ "fcc-cremesp-2016#11": {
+  "topic": "lp-reescrita",
+  "note": null
+ },
+ "fcc-cremesp-2016#12": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-cremesp-2016#13": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-cremesp-2016#14": {
+  "topic": "lp-reescrita",
+  "note": null
+ },
+ "fcc-cremesp-2016#15": {
+  "topic": "lp-reescrita",
+  "note": null
+ },
+ "fcc-cremesp-2016#16": {
+  "topic": "mat-mmc-mdc",
+  "note": null
+ },
+ "fcc-cremesp-2016#17": {
+  "topic": "mat-razao-proporcao",
+  "note": null
+ },
+ "fcc-cremesp-2016#18": {
+  "topic": "mat-razao-proporcao",
+  "note": null
+ },
+ "fcc-cremesp-2016#19": {
+  "topic": "mat-porcentagem",
+  "note": null
+ },
+ "fcc-cremesp-2016#20": {
+  "topic": "mat-porcentagem",
+  "note": null
+ },
+ "fcc-cremesp-2016#22": {
+  "topic": "mat-razao-proporcao",
+  "note": null
+ },
+ "fcc-cremesp-2016#24": {
+  "topic": "mat-equacoes",
+  "note": null
+ },
+ "fcc-cremesp-2016#27": {
+  "topic": "rl-logica-argumentacao",
+  "note": null
+ },
+ "fcc-cremesp-2016#28": {
+  "topic": "rl-logica-argumentacao",
+  "note": null
+ },
+ "fcc-cremesp-2016#29": {
+  "topic": "rl-diagramas",
+  "note": null
+ },
+ "fcc-cremesp-2016#30": {
+  "topic": "rl-logica-argumentacao",
+  "note": null
+ },
+ "fcc-cremesp-2016#31": {
+  "topic": "inf-seguranca",
+  "note": null
+ },
+ "fcc-cremesp-2016#32": {
+  "topic": "inf-hardware-software",
+  "note": null
+ },
+ "fcc-cremesp-2016#33": {
+  "topic": "inf-internet-email",
+  "note": null
+ },
+ "fcc-cremesp-2016#34": {
+  "topic": "inf-seguranca",
+  "note": null
+ },
+ "fcc-cremesp-2016#35": {
+  "topic": "inf-windows",
+  "note": null
+ },
+ "fcc-cremesp-2016#36": {
+  "topic": "inf-windows",
+  "note": null
+ },
+ "fcc-cremesp-2016#37": {
+  "topic": "inf-word",
+  "note": null
+ },
+ "fcc-cremesp-2016#38": {
+  "topic": "inf-word",
+  "note": null
+ },
+ "fcc-cremesp-2016#41": {
+  "topic": "inf-hardware-software",
+  "note": null
+ },
+ "fcc-cremesp-2016#42": {
+  "topic": "inf-word",
+  "note": null
+ },
+ "fcc-cremesp-2016#43": {
+  "topic": "inf-internet-email",
+  "note": null
+ },
+ "fcc-cremesp-2016#44": {
+  "topic": "inf-windows",
+  "note": null
+ },
+ "fcc-cremesp-2016#45": {
+  "topic": "inf-internet-email",
+  "note": null
+ },
+ "fcc-cremesp-2016#46": {
+  "topic": "inf-windows",
+  "note": null
+ },
+ "fcc-cremesp-2016#47": {
+  "topic": "inf-hardware-software",
+  "note": null
+ },
+ "fcc-cremesp-2016#48": {
+  "topic": "inf-internet-email",
+  "note": null
+ },
+ "fcc-cremesp-2016#49": {
+  "topic": "inf-nuvem-colaboracao",
+  "note": null
+ },
+ "fcc-trt4-2015#1": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-trt4-2015#2": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-trt4-2015#3": {
+  "topic": "lp-vozes-verbais",
+  "note": null
+ },
+ "fcc-trt4-2015#4": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-trt4-2015#5": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-trt4-2015#6": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-trt4-2015#7": {
+  "topic": "lp-regencia",
+  "note": null
+ },
+ "fcc-trt4-2015#8": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-trt4-2015#9": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-trt4-2015#10": {
+  "topic": "lp-morfossintaxe",
+  "note": null
+ },
+ "fcc-trt4-2015#11": {
+  "topic": "lp-crase",
+  "note": null
+ },
+ "fcc-trt4-2015#12": {
+  "topic": "lp-reescrita",
+  "note": null
+ },
+ "fcc-trt4-2015#13": {
+  "topic": "rl-logica-argumentacao",
+  "note": null
+ },
+ "fcc-trt4-2015#14": {
+  "topic": "mat-porcentagem",
+  "note": null
+ },
+ "fcc-trt4-2015#15": {
+  "topic": "mat-regra-tres",
+  "note": null
+ },
+ "fcc-trt4-2015#17": {
+  "topic": "rl-logica-argumentacao",
+  "note": null
+ },
+ "fcc-trt4-2015#18": {
+  "topic": "rl-logica-argumentacao",
+  "note": null
+ },
+ "fcc-trt4-2015#19": {
+  "topic": "rl-sequencias",
+  "note": null
+ },
+ "fcc-trt4-2015#20": {
+  "topic": "mat-equacoes",
+  "note": null
+ },
+ "fcc-trt4-2015#21": {
+  "topic": "dad-agentes",
+  "note": "Lei 8.112/1990 (correlata)"
+ },
+ "fcc-trt4-2015#22": {
+  "topic": "dad-agentes",
+  "note": "Lei 8.112/1990 (correlata)"
+ },
+ "fcc-trt4-2015#23": {
+  "topic": "dad-poderes",
+  "note": "Lei 9.784/1999 – delegação e avocação (correlata)"
+ },
+ "fcc-trt4-2015#24": {
+  "topic": "dad-principios",
+  "note": "Lei 8.429/1992 – improbidade (correlata)"
+ },
+ "fcc-trt4-2015#25": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2015#26": {
+  "topic": "inf-internet-email",
+  "note": null
+ },
+ "fcc-trt4-2015#27": {
+  "topic": "inf-windows",
+  "note": null
+ },
+ "fcc-trt4-2015#28": {
+  "topic": "inf-word",
+  "note": null
+ },
+ "fcc-trt4-2015#29": {
+  "topic": "inf-word",
+  "note": "LibreOffice Writer (correlata)"
+ },
+ "fcc-trt4-2015#30": {
+  "topic": "inf-windows",
+  "note": null
+ },
+ "fcc-trt4-2015#31": {
+  "topic": "nap-qualidade",
+  "note": null
+ },
+ "fcc-trt4-2015#32": {
+  "topic": "nap-planejamento-niveis",
+  "note": null
+ },
+ "fcc-trt4-2015#33": {
+  "topic": "nap-processos-projetos",
+  "note": null
+ },
+ "fcc-trt4-2015#34": {
+  "topic": "nap-processos-projetos",
+  "note": null
+ },
+ "fcc-trt4-2015#35": {
+  "topic": "nap-estrutura-organizacional",
+  "note": null
+ },
+ "fcc-trt4-2015#36": {
+  "topic": "nap-qualidade",
+  "note": null
+ },
+ "fcc-trt4-2015#37": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2015#38": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2015#39": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2015#40": {
+  "topic": "ctr-licitacoes",
+  "note": "pregão – Lei 10.520/2002 (correlata)"
+ },
+ "fcc-trt4-2015#41": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2015#42": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2015#43": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2015#44": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2015#45": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#1": {
+  "topic": "eti-servico-publico",
+  "note": null
+ },
+ "fcc-inss-2012#2": {
+  "topic": "eti-servico-publico",
+  "note": null
+ },
+ "fcc-inss-2012#3": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#4": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#5": {
+  "topic": "dad-agentes",
+  "note": null
+ },
+ "fcc-inss-2012#6": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#7": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#8": {
+  "topic": "dad-atos",
+  "note": null
+ },
+ "fcc-inss-2012#9": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-inss-2012#10": {
+  "topic": "lp-semantica",
+  "note": null
+ },
+ "fcc-inss-2012#11": {
+  "topic": "lp-morfossintaxe",
+  "note": null
+ },
+ "fcc-inss-2012#12": {
+  "topic": "lp-crase",
+  "note": null
+ },
+ "fcc-inss-2012#13": {
+  "topic": "lp-regencia",
+  "note": null
+ },
+ "fcc-inss-2012#14": {
+  "topic": "lp-concordancia",
+  "note": null
+ },
+ "fcc-inss-2012#15": {
+  "topic": "rl-logica-argumentacao",
+  "note": null
+ },
+ "fcc-inss-2012#16": {
+  "topic": "mat-porcentagem",
+  "note": null
+ },
+ "fcc-inss-2012#17": {
+  "topic": "mat-porcentagem",
+  "note": null
+ },
+ "fcc-inss-2012#18": {
+  "topic": "inf-internet-email",
+  "note": null
+ },
+ "fcc-inss-2012#19": {
+  "topic": "inf-hardware-software",
+  "note": null
+ },
+ "fcc-bb-2013#1": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-bb-2013#2": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-bb-2013#3": {
+  "topic": "lp-pronomes",
+  "note": null
+ },
+ "fcc-bb-2013#4": {
+  "topic": "lp-semantica",
+  "note": null
+ },
+ "fcc-bb-2013#5": {
+  "topic": "lp-pontuacao",
+  "note": null
+ },
+ "fcc-bb-2013#6": {
+  "topic": "lp-reescrita",
+  "note": null
+ },
+ "fcc-bb-2013#7": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-bb-2013#8": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-bb-2013#9": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-bb-2013#10": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-bb-2013#11": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-bb-2013#12": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-bb-2013#13": {
+  "topic": "lp-reescrita",
+  "note": null
+ },
+ "fcc-bb-2013#14": {
+  "topic": "lp-reescrita",
+  "note": null
+ },
+ "fcc-bb-2013#15": {
+  "topic": "lp-conectivos",
+  "note": null
+ },
+ "fcc-bb-2013#17": {
+  "topic": "inf-excel",
+  "note": null
+ },
+ "fcc-bb-2013#18": {
+  "topic": "mat-mmc-mdc",
+  "note": null
+ },
+ "fcc-bb-2013#19": {
+  "topic": "mat-operacoes-racionais",
+  "note": null
+ },
+ "fcc-bb-2013#20": {
+  "topic": "mat-razao-proporcao",
+  "note": null
+ },
+ "fcc-bb-2013#21": {
+  "topic": "mat-equacoes",
+  "note": null
+ },
+ "fcc-bb-2013#22": {
+  "topic": "mat-tabelas-graficos",
+  "note": null
+ },
+ "fcc-bb-2013#23": {
+  "topic": "mat-porcentagem",
+  "note": null
+ },
+ "fcc-bb-2013#24": {
+  "topic": "mat-razao-proporcao",
+  "note": null
+ },
+ "fcc-bb-2013#25": {
+  "topic": "mat-porcentagem",
+  "note": null
+ },
+ "fcc-bb-2013#26": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-bb-2013#27": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-bb-2013#28": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-bb-2013#29": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-bb-2013#30": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-bb-2013#31": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-bb-2013#32": {
+  "topic": "cor-cultura",
+  "note": null
+ },
+ "fcc-bb-2013#33": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-bb-2013#34": {
+  "topic": "eti-servico-publico",
+  "note": null
+ },
+ "fcc-bb-2013#35": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-bb-2013#36": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-bb-2013#37": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-bb-2013#38": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-bb-2013#39": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-bb-2013#40": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-bb-2013#41": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-bb-2013#42": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-bb-2013#43": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-bb-2013#44": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-bb-2013#45": {
+  "topic": "ges-abordagens",
+  "note": null
+ },
+ "fcc-bb-2013#46": {
+  "topic": "ges-abordagens",
+  "note": null
+ },
+ "fcc-bb-2013#47": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-bb-2013#48": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-bb-2013#49": {
+  "topic": "inf-word",
+  "note": null
+ },
+ "fcc-bb-2013#50": {
+  "topic": "inf-excel",
+  "note": null
+ },
+ "fcc-bb-2013#51": {
+  "topic": "inf-internet-email",
+  "note": null
+ },
+ "fcc-bb-2013#52": {
+  "topic": "inf-windows",
+  "note": null
+ },
+ "fcc-bb-2013#53": {
+  "topic": "inf-hardware-software",
+  "note": null
+ },
+ "fcc-bb-2013#54": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-bb-2013#55": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-bb-2013#56": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-bb-2013#57": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-bb-2013#58": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-bb-2013#59": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-bb-2013#60": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2011#1": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-trt4-2011#2": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-trt4-2011#3": {
+  "topic": "lp-reescrita",
+  "note": null
+ },
+ "fcc-trt4-2011#4": {
+  "topic": "lp-reescrita",
+  "note": null
+ },
+ "fcc-trt4-2011#5": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-trt4-2011#6": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-trt4-2011#7": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-trt4-2011#8": {
+  "topic": "lp-pontuacao",
+  "note": null
+ },
+ "fcc-trt4-2011#9": {
+  "topic": "lp-pontuacao",
+  "note": null
+ },
+ "fcc-trt4-2011#10": {
+  "topic": "lp-tempos-modos",
+  "note": null
+ },
+ "fcc-trt4-2011#11": {
+  "topic": "lp-reescrita",
+  "note": null
+ },
+ "fcc-trt4-2011#12": {
+  "topic": "lp-reescrita",
+  "note": null
+ },
+ "fcc-trt4-2011#13": {
+  "topic": "mat-operacoes-racionais",
+  "note": null
+ },
+ "fcc-trt4-2011#14": {
+  "topic": "mat-porcentagem",
+  "note": null
+ },
+ "fcc-trt4-2011#15": {
+  "topic": "mat-porcentagem",
+  "note": null
+ },
+ "fcc-trt4-2011#16": {
+  "topic": "mat-razao-proporcao",
+  "note": null
+ },
+ "fcc-trt4-2011#17": {
+  "topic": "mat-razao-proporcao",
+  "note": null
+ },
+ "fcc-trt4-2011#18": {
+  "topic": "mat-porcentagem",
+  "note": null
+ },
+ "fcc-trt4-2011#19": {
+  "topic": "mat-equacoes",
+  "note": null
+ },
+ "fcc-trt4-2011#20": {
+  "topic": "mat-equacoes",
+  "note": null
+ },
+ "fcc-trt4-2011#21": {
+  "topic": "dad-agentes",
+  "note": "Lei 8.112/1990 (correlata)"
+ },
+ "fcc-trt4-2011#22": {
+  "topic": "dad-agentes",
+  "note": "Lei 8.112/1990 (correlata)"
+ },
+ "fcc-trt4-2011#23": {
+  "topic": "dad-agentes",
+  "note": "Lei 8.112/1990 (correlata)"
+ },
+ "fcc-trt4-2011#24": {
+  "topic": "dad-agentes",
+  "note": "Lei 8.112/1990 (correlata)"
+ },
+ "fcc-trt4-2011#25": {
+  "topic": "dad-agentes",
+  "note": "Lei 8.112/1990 (correlata)"
+ },
+ "fcc-trt4-2011#26": {
+  "topic": "inf-hardware-software",
+  "note": null
+ },
+ "fcc-trt4-2011#27": {
+  "topic": "inf-hardware-software",
+  "note": null
+ },
+ "fcc-trt4-2011#28": {
+  "topic": "inf-internet-email",
+  "note": null
+ },
+ "fcc-trt4-2011#29": {
+  "topic": "inf-word",
+  "note": "BrOffice Writer (correlata)"
+ },
+ "fcc-trt4-2011#30": {
+  "topic": "inf-windows",
+  "note": null
+ },
+ "fcc-trt4-2011#31": {
+  "topic": "nap-estrutura-organizacional",
+  "note": null
+ },
+ "fcc-trt4-2011#32": {
+  "topic": "nap-desempenho",
+  "note": null
+ },
+ "fcc-trt4-2011#33": {
+  "topic": "nap-processos-projetos",
+  "note": null
+ },
+ "fcc-trt4-2011#34": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2011#35": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2011#36": {
+  "topic": "nap-qualidade",
+  "note": null
+ },
+ "vunesp-cetesb-2013#1": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "vunesp-cetesb-2013#2": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "vunesp-cetesb-2013#3": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "vunesp-cetesb-2013#4": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "vunesp-cetesb-2013#5": {
+  "topic": "lp-semantica",
+  "note": null
+ },
+ "vunesp-cetesb-2013#6": {
+  "topic": "lp-morfossintaxe",
+  "note": null
+ },
+ "vunesp-cetesb-2013#7": {
+  "topic": "lp-semantica",
+  "note": null
+ },
+ "vunesp-cetesb-2013#8": {
+  "topic": "lp-semantica",
+  "note": null
+ },
+ "vunesp-cetesb-2013#9": {
+  "topic": "lp-conectivos",
+  "note": null
+ },
+ "vunesp-cetesb-2013#10": {
+  "topic": "lp-concordancia",
+  "note": null
+ },
+ "vunesp-cetesb-2013#11": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "vunesp-cetesb-2013#12": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "vunesp-cetesb-2013#13": {
+  "topic": "lp-concordancia",
+  "note": null
+ },
+ "vunesp-cetesb-2013#14": {
+  "topic": "lp-semantica",
+  "note": null
+ },
+ "vunesp-cetesb-2013#15": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "vunesp-cetesb-2013#16": {
+  "topic": "lp-pronomes",
+  "note": null
+ },
+ "vunesp-cetesb-2013#17": {
+  "topic": "lp-pontuacao",
+  "note": null
+ },
+ "vunesp-cetesb-2013#18": {
+  "topic": "lp-crase",
+  "note": null
+ },
+ "vunesp-cetesb-2013#19": {
+  "topic": "mat-operacoes-racionais",
+  "note": null
+ },
+ "vunesp-cetesb-2013#20": {
+  "topic": "mat-razao-proporcao",
+  "note": null
+ },
+ "vunesp-cetesb-2013#21": {
+  "topic": "mat-porcentagem",
+  "note": null
+ },
+ "vunesp-cetesb-2013#22": {
+  "topic": "mat-porcentagem",
+  "note": null
+ },
+ "vunesp-cetesb-2013#23": {
+  "topic": "mat-equacoes",
+  "note": null
+ },
+ "vunesp-cetesb-2013#24": {
+  "topic": "mat-medidas",
+  "note": null
+ },
+ "vunesp-cetesb-2013#26": {
+  "topic": "mat-tabelas-graficos",
+  "note": null
+ },
+ "vunesp-cetesb-2013#27": {
+  "topic": "mat-regra-tres",
+  "note": null
+ },
+ "vunesp-cetesb-2013#28": {
+  "topic": "X",
+  "note": null
+ },
+ "vunesp-cetesb-2013#29": {
+  "topic": "inf-windows",
+  "note": null
+ },
+ "vunesp-cetesb-2013#35": {
+  "topic": "inf-internet-email",
+  "note": null
+ },
+ "vunesp-cetesb-2013#36": {
+  "topic": "inf-internet-email",
+  "note": null
+ },
+ "vunesp-cetesb-2013#37": {
+  "topic": "inf-seguranca",
+  "note": null
+ },
+ "vunesp-cetesb-2013#38": {
+  "topic": "inf-seguranca",
+  "note": null
+ },
+ "vunesp-cetesb-2013#42": {
+  "topic": "inf-internet-email",
+  "note": null
+ },
+ "vunesp-cetesb-2013#43": {
+  "topic": "fora",
+  "note": null
+ },
+ "vunesp-cetesb-2013#44": {
+  "topic": "fora",
+  "note": null
+ },
+ "vunesp-cetesb-2013#45": {
+  "topic": "fora",
+  "note": null
+ },
+ "vunesp-cetesb-2013#46": {
+  "topic": "fora",
+  "note": null
+ },
+ "vunesp-cetesb-2013#47": {
+  "topic": "fora",
+  "note": null
+ },
+ "vunesp-cetesb-2013#48": {
+  "topic": "fora",
+  "note": null
+ },
+ "vunesp-cetesb-2013#49": {
+  "topic": "fora",
+  "note": null
+ },
+ "vunesp-cetesb-2013#50": {
+  "topic": "fora",
+  "note": null
+ },
+ "vunesp-cetesb-2009#1": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "vunesp-cetesb-2009#2": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "vunesp-cetesb-2009#3": {
+  "topic": "lp-pronomes",
+  "note": null
+ },
+ "vunesp-cetesb-2009#4": {
+  "topic": "lp-semantica",
+  "note": null
+ },
+ "vunesp-cetesb-2009#5": {
+  "topic": "lp-conectivos",
+  "note": null
+ },
+ "vunesp-cetesb-2009#7": {
+  "topic": "lp-conectivos",
+  "note": null
+ },
+ "vunesp-cetesb-2009#8": {
+  "topic": "lp-pontuacao",
+  "note": null
+ },
+ "vunesp-cetesb-2009#9": {
+  "topic": "lp-tempos-modos",
+  "note": null
+ },
+ "vunesp-cetesb-2009#10": {
+  "topic": "lp-pronomes",
+  "note": null
+ },
+ "vunesp-cetesb-2009#11": {
+  "topic": "lp-conectivos",
+  "note": null
+ },
+ "vunesp-cetesb-2009#12": {
+  "topic": "lp-semantica",
+  "note": null
+ },
+ "vunesp-cetesb-2009#13": {
+  "topic": "lp-regencia",
+  "note": null
+ },
+ "vunesp-cetesb-2009#14": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "vunesp-cetesb-2009#15": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "vunesp-cetesb-2009#16": {
+  "topic": "lp-semantica",
+  "note": null
+ },
+ "vunesp-cetesb-2009#17": {
+  "topic": "lp-conectivos",
+  "note": null
+ },
+ "vunesp-cetesb-2009#18": {
+  "topic": "lp-crase",
+  "note": null
+ },
+ "vunesp-cetesb-2009#19": {
+  "topic": "lp-pronomes",
+  "note": null
+ },
+ "vunesp-cetesb-2009#20": {
+  "topic": "lp-tempos-modos",
+  "note": null
+ },
+ "vunesp-cetesb-2009#21": {
+  "topic": "mat-porcentagem",
+  "note": null
+ },
+ "vunesp-cetesb-2009#22": {
+  "topic": "mat-regra-tres",
+  "note": null
+ },
+ "vunesp-cetesb-2009#23": {
+  "topic": "mat-mmc-mdc",
+  "note": null
+ },
+ "vunesp-cetesb-2009#24": {
+  "topic": "mat-porcentagem",
+  "note": null
+ },
+ "vunesp-cetesb-2009#25": {
+  "topic": "mat-equacoes",
+  "note": null
+ },
+ "vunesp-cetesb-2009#26": {
+  "topic": "mat-equacoes",
+  "note": null
+ },
+ "vunesp-cetesb-2009#27": {
+  "topic": "mat-tabelas-graficos",
+  "note": null
+ },
+ "vunesp-cetesb-2009#29": {
+  "topic": "mat-porcentagem",
+  "note": null
+ },
+ "vunesp-cetesb-2009#30": {
+  "topic": "mat-operacoes-racionais",
+  "note": null
+ },
+ "vunesp-cetesb-2009#31": {
+  "topic": "inf-word",
+  "note": null
+ },
+ "vunesp-cetesb-2009#32": {
+  "topic": "inf-word",
+  "note": null
+ },
+ "vunesp-cetesb-2009#39": {
+  "topic": "inf-powerpoint",
+  "note": null
+ },
+ "vunesp-cetesb-2009#40": {
+  "topic": "X",
+  "note": null
+ },
+ "vunesp-cetesb-2009#41": {
+  "topic": "tga-tipos-org",
+  "note": null
+ },
+ "vunesp-cetesb-2009#42": {
+  "topic": "nap-estrutura-organizacional",
+  "note": null
+ },
+ "vunesp-cetesb-2009#43": {
+  "topic": "aml-compras",
+  "note": null
+ },
+ "vunesp-cetesb-2009#44": {
+  "topic": "aml-compras",
+  "note": null
+ },
+ "vunesp-cetesb-2009#45": {
+  "topic": "ctr-licitacoes",
+  "note": "Lei 8.666/1993 – conceito de obra (correlata, lei revogada)"
+ },
+ "vunesp-cetesb-2009#46": {
+  "topic": "ctr-contratos",
+  "note": "Lei 8.666/1993 (correlata, lei revogada)"
+ },
+ "vunesp-cetesb-2009#47": {
+  "topic": "fora",
+  "note": null
+ },
+ "vunesp-cetesb-2009#48": {
+  "topic": "fora",
+  "note": null
+ },
+ "vunesp-cetesb-2009#49": {
+  "topic": "fora",
+  "note": null
+ },
+ "vunesp-cetesb-2009#50": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#21": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#22": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#23": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#24": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#25": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#26": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#27": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#28": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#29": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#30": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#31": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#32": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#33": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#34": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#35": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#36": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#37": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#38": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#39": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#40": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#41": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#42": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#43": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#44": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#45": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#46": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#47": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#48": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#49": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#50": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#51": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#52": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#53": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#54": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#55": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#56": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#57": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#58": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#59": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-inss-2012#60": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-sabesp-2018#1": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-sabesp-2018#2": {
+  "topic": "lp-pontuacao",
+  "note": null
+ },
+ "fcc-sabesp-2018#3": {
+  "topic": "lp-crase",
+  "note": null
+ },
+ "fcc-sabesp-2018#4": {
+  "topic": "lp-conectivos",
+  "note": null
+ },
+ "fcc-sabesp-2018#5": {
+  "topic": "lp-concordancia",
+  "note": null
+ },
+ "fcc-sabesp-2018#6": {
+  "topic": "lp-reescrita",
+  "note": null
+ },
+ "fcc-sabesp-2018#7": {
+  "topic": "lp-reescrita",
+  "note": null
+ },
+ "fcc-sabesp-2018#8": {
+  "topic": "lp-pronomes",
+  "note": null
+ },
+ "fcc-sabesp-2018#9": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-sabesp-2018#10": {
+  "topic": "lp-concordancia",
+  "note": null
+ },
+ "fcc-sabesp-2018#11": {
+  "topic": "lp-vozes-verbais",
+  "note": null
+ },
+ "fcc-sabesp-2018#12": {
+  "topic": "lp-morfossintaxe",
+  "note": null
+ },
+ "fcc-sabesp-2018#13": {
+  "topic": "lp-morfossintaxe",
+  "note": null
+ },
+ "fcc-sabesp-2018#14": {
+  "topic": "lp-tempos-modos",
+  "note": null
+ },
+ "fcc-sabesp-2018#15": {
+  "topic": "lp-regencia",
+  "note": null
+ },
+ "fcc-sabesp-2018#16": {
+  "topic": "mat-razao-proporcao",
+  "note": null
+ },
+ "fcc-sabesp-2018#17": {
+  "topic": "X",
+  "note": null
+ },
+ "fcc-sabesp-2018#18": {
+  "topic": "mat-porcentagem",
+  "note": null
+ },
+ "fcc-sabesp-2018#19": {
+  "topic": "mat-mmc-mdc",
+  "note": null
+ },
+ "fcc-sabesp-2018#20": {
+  "topic": "mat-operacoes-racionais",
+  "note": null
+ },
+ "fcc-sabesp-2018#21": {
+  "topic": "mat-porcentagem",
+  "note": null
+ },
+ "fcc-sabesp-2018#22": {
+  "topic": "mat-regra-tres",
+  "note": null
+ },
+ "fcc-sabesp-2018#23": {
+  "topic": "inf-windows",
+  "note": null
+ },
+ "fcc-sabesp-2018#24": {
+  "topic": "inf-windows",
+  "note": null
+ },
+ "fcc-sabesp-2018#25": {
+  "topic": "inf-word",
+  "note": null
+ },
+ "fcc-sabesp-2018#26": {
+  "topic": "inf-excel",
+  "note": null
+ },
+ "fcc-sabesp-2018#27": {
+  "topic": "inf-excel",
+  "note": null
+ },
+ "fcc-sabesp-2018#28": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-sabesp-2018#29": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-sabesp-2018#30": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-sabesp-2018#31": {
+  "topic": "nap-gestao-publica-privada",
+  "note": null
+ },
+ "fcc-sabesp-2018#32": {
+  "topic": "tga-funcoes",
+  "note": null
+ },
+ "fcc-sabesp-2018#33": {
+  "topic": "eti-servico-publico",
+  "note": null
+ },
+ "fcc-sabesp-2018#34": {
+  "topic": "tga-funcoes",
+  "note": null
+ },
+ "fcc-sabesp-2018#35": {
+  "topic": "gpe-conceitos-fases",
+  "note": null
+ },
+ "fcc-sabesp-2018#36": {
+  "topic": "nap-estrutura-organizacional",
+  "note": null
+ },
+ "fcc-sabesp-2018#37": {
+  "topic": "nap-qualidade",
+  "note": null
+ },
+ "fcc-sabesp-2018#38": {
+  "topic": "gpe-recrutamento-selecao",
+  "note": null
+ },
+ "fcc-sabesp-2018#39": {
+  "topic": "gpe-recrutamento-selecao",
+  "note": null
+ },
+ "fcc-sabesp-2018#40": {
+  "topic": "cor-clima",
+  "note": null
+ },
+ "fcc-sabesp-2018#41": {
+  "topic": "cor-cultura",
+  "note": null
+ },
+ "fcc-sabesp-2018#42": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-sabesp-2018#43": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-sabesp-2018#44": {
+  "topic": "ctr-licitacoes",
+  "note": "Constituição Federal art. 37, XXI (base das licitações nas estatais)"
+ },
+ "fcc-sabesp-2018#45": {
+  "topic": "gpe-treinamento",
+  "note": null
+ },
+ "fcc-sabesp-2018#46": {
+  "topic": "nap-processos-projetos",
+  "note": null
+ },
+ "fcc-sabesp-2018#47": {
+  "topic": "nap-processos-projetos",
+  "note": null
+ },
+ "fcc-sabesp-2018#48": {
+  "topic": "nap-processos-projetos",
+  "note": null
+ },
+ "fcc-sabesp-2018#49": {
+  "topic": "cor-conceitos",
+  "note": null
+ },
+ "fcc-sabesp-2018#50": {
+  "topic": "gpe-cargos-salarios",
+  "note": null
+ },
+ "fcc-metro-2014-aa#1": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-metro-2014-aa#2": {
+  "topic": "lp-conectivos",
+  "note": null
+ },
+ "fcc-metro-2014-aa#3": {
+  "topic": "lp-vozes-verbais",
+  "note": null
+ },
+ "fcc-metro-2014-aa#4": {
+  "topic": "lp-reescrita",
+  "note": null
+ },
+ "fcc-metro-2014-aa#5": {
+  "topic": "lp-pronomes",
+  "note": null
+ },
+ "fcc-metro-2014-aa#6": {
+  "topic": "lp-concordancia",
+  "note": null
+ },
+ "fcc-metro-2014-aa#7": {
+  "topic": "lp-pontuacao",
+  "note": null
+ },
+ "fcc-metro-2014-aa#8": {
+  "topic": "lp-conectivos",
+  "note": null
+ },
+ "fcc-metro-2014-aa#9": {
+  "topic": "lp-crase",
+  "note": null
+ },
+ "fcc-metro-2014-aa#10": {
+  "topic": "lp-conectivos",
+  "note": null
+ },
+ "fcc-metro-2014-aa#11": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-metro-2014-aa#12": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-metro-2014-aa#13": {
+  "topic": "lp-tempos-modos",
+  "note": null
+ },
+ "fcc-metro-2014-aa#14": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-metro-2014-aa#15": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-metro-2014-aa#16": {
+  "topic": "lp-reescrita",
+  "note": null
+ },
+ "fcc-metro-2014-aa#17": {
+  "topic": "lp-regencia",
+  "note": null
+ },
+ "fcc-metro-2014-aa#18": {
+  "topic": "lp-regencia",
+  "note": null
+ },
+ "fcc-metro-2014-aa#19": {
+  "topic": "lp-conectivos",
+  "note": null
+ },
+ "fcc-metro-2014-aa#20": {
+  "topic": "lp-concordancia",
+  "note": null
+ },
+ "fcc-metro-2014-aa#21": {
+  "topic": "mat-medidas",
+  "note": null
+ },
+ "fcc-metro-2014-aa#22": {
+  "topic": "mat-operacoes-racionais",
+  "note": null
+ },
+ "fcc-metro-2014-aa#23": {
+  "topic": "mat-operacoes-racionais",
+  "note": null
+ },
+ "fcc-metro-2014-aa#24": {
+  "topic": "mat-operacoes-racionais",
+  "note": null
+ },
+ "fcc-metro-2014-aa#25": {
+  "topic": "mat-operacoes-racionais",
+  "note": null
+ },
+ "fcc-metro-2014-aa#26": {
+  "topic": "mat-medidas",
+  "note": null
+ },
+ "fcc-metro-2014-aa#27": {
+  "topic": "mat-porcentagem",
+  "note": null
+ },
+ "fcc-metro-2014-aa#28": {
+  "topic": "mat-razao-proporcao",
+  "note": null
+ },
+ "fcc-metro-2014-aa#29": {
+  "topic": "mat-operacoes-racionais",
+  "note": null
+ },
+ "fcc-metro-2014-aa#30": {
+  "topic": "rl-logica-argumentacao",
+  "note": null
+ },
+ "fcc-metro-2014-aa#31": {
+  "topic": "rl-diagramas",
+  "note": null
+ },
+ "fcc-metro-2014-aa#32": {
+  "topic": "mat-razao-proporcao",
+  "note": null
+ },
+ "fcc-metro-2014-aa#33": {
+  "topic": "mat-equacoes",
+  "note": null
+ },
+ "fcc-metro-2014-aa#34": {
+  "topic": "rl-logica-argumentacao",
+  "note": null
+ },
+ "fcc-metro-2014-aa#35": {
+  "topic": "mat-tabelas-graficos",
+  "note": null
+ },
+ "fcc-metro-2014-aa#36": {
+  "topic": "rl-logica-argumentacao",
+  "note": null
+ },
+ "fcc-metro-2014-aa#37": {
+  "topic": "rl-sequencias",
+  "note": null
+ },
+ "fcc-metro-2014-aa#38": {
+  "topic": "rl-sequencias",
+  "note": null
+ },
+ "fcc-metro-2014-aa#39": {
+  "topic": "mat-porcentagem",
+  "note": null
+ },
+ "fcc-metro-2014-aa#40": {
+  "topic": "rl-logica-argumentacao",
+  "note": null
+ },
+ "fcc-metro-2014-aa#41": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-aa#42": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-aa#43": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-aa#44": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-aa#45": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-aa#46": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-aa#47": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-aa#48": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-aa#49": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-aa#50": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#31": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#32": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#33": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#34": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#35": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#36": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#37": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#38": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#39": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#40": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#41": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#42": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#43": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#44": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#45": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#46": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#47": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#48": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#49": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#50": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#51": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#52": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#53": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#54": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#55": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#56": {
+  "topic": "inf-excel",
+  "note": null
+ },
+ "fcc-metro-2014-sec#57": {
+  "topic": "inf-word",
+  "note": null
+ },
+ "fcc-metro-2014-sec#58": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-sec#59": {
+  "topic": "cor-conceitos",
+  "note": null
+ },
+ "fcc-metro-2014-sec#60": {
+  "topic": "gpe-conceitos-fases",
+  "note": null
+ },
+ "fcc-metro-2014-almx#31": {
+  "topic": "aml-almoxarifado",
+  "note": "inventário"
+ },
+ "fcc-metro-2014-almx#32": {
+  "topic": "aml-almoxarifado",
+  "note": "codificação de materiais"
+ },
+ "fcc-metro-2014-almx#33": {
+  "topic": "X",
+  "note": null
+ },
+ "fcc-metro-2014-almx#34": {
+  "topic": "X",
+  "note": null
+ },
+ "fcc-metro-2014-almx#35": {
+  "topic": "aml-almoxarifado",
+  "note": "armazenagem"
+ },
+ "fcc-metro-2014-almx#36": {
+  "topic": "aml-almoxarifado",
+  "note": "layout de almoxarifado"
+ },
+ "fcc-metro-2014-almx#37": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-almx#38": {
+  "topic": "aml-almoxarifado",
+  "note": "armazenagem e empilhamento (NR-11)"
+ },
+ "fcc-metro-2014-almx#39": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-almx#40": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-almx#41": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-almx#42": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-almx#43": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-almx#44": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-almx#45": {
+  "topic": "mat-medidas",
+  "note": null
+ },
+ "fcc-metro-2014-almx#46": {
+  "topic": "mat-medidas",
+  "note": null
+ },
+ "fcc-metro-2014-almx#47": {
+  "topic": "mat-medidas",
+  "note": null
+ },
+ "fcc-metro-2014-almx#48": {
+  "topic": "mat-operacoes-racionais",
+  "note": null
+ },
+ "fcc-metro-2014-almx#49": {
+  "topic": "mat-operacoes-racionais",
+  "note": null
+ },
+ "fcc-metro-2014-almx#50": {
+  "topic": "mat-medidas",
+  "note": null
+ },
+ "fcc-metro-2014-almx#51": {
+  "topic": "mat-medidas",
+  "note": null
+ },
+ "fcc-metro-2014-almx#52": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-almx#53": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-almx#54": {
+  "topic": "aml-almoxarifado",
+  "note": "formas de fornecimento"
+ },
+ "fcc-metro-2014-almx#55": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-almx#56": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-almx#57": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-almx#58": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-almx#59": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-metro-2014-almx#60": {
+  "topic": "fora",
+  "note": null
+ },
+ "vunesp-cetesb-2013-rh#43": {
+  "topic": "fora",
+  "note": null
+ },
+ "vunesp-cetesb-2013-rh#44": {
+  "topic": "fora",
+  "note": null
+ },
+ "vunesp-cetesb-2013-rh#45": {
+  "topic": "fora",
+  "note": null
+ },
+ "vunesp-cetesb-2013-rh#46": {
+  "topic": "fora",
+  "note": null
+ },
+ "vunesp-cetesb-2013-rh#47": {
+  "topic": "fora",
+  "note": null
+ },
+ "vunesp-cetesb-2013-rh#48": {
+  "topic": "fora",
+  "note": null
+ },
+ "vunesp-cetesb-2013-sec#43": {
+  "topic": "nap-processos-projetos",
+  "note": "O&M (métodos de trabalho)"
+ },
+ "vunesp-cetesb-2013-sec#44": {
+  "topic": "fora",
+  "note": null
+ },
+ "vunesp-cetesb-2013-sec#45": {
+  "topic": "fora",
+  "note": null
+ },
+ "vunesp-cetesb-2013-sec#46": {
+  "topic": "fora",
+  "note": null
+ },
+ "vunesp-cetesb-2013-sec#47": {
+  "topic": "fora",
+  "note": null
+ },
+ "vunesp-cetesb-2013-sec#48": {
+  "topic": "fora",
+  "note": null
+ },
+ "vunesp-cetesb-2013-esc#17": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "vunesp-cetesb-2013-esc#18": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "vunesp-cetesb-2013-esc#19": {
+  "topic": "lp-regencia",
+  "note": null
+ },
+ "vunesp-cetesb-2013-esc#20": {
+  "topic": "lp-conectivos",
+  "note": null
+ },
+ "vunesp-cetesb-2013-esc#21": {
+  "topic": "lp-regencia",
+  "note": null
+ },
+ "vunesp-cetesb-2013-esc#24": {
+  "topic": "X",
+  "note": null
+ },
+ "vunesp-cetesb-2013-esc#26": {
+  "topic": "mat-mmc-mdc",
+  "note": null
+ },
+ "vunesp-cetesb-2013-esc#27": {
+  "topic": "mat-mmc-mdc",
+  "note": null
+ },
+ "vunesp-cetesb-2013-esc#29": {
+  "topic": "mat-razao-proporcao",
+  "note": null
+ },
+ "vunesp-cetesb-2013-esc#31": {
+  "topic": "mat-equacoes",
+  "note": null
+ },
+ "vunesp-cetesb-2013-esc#32": {
+  "topic": "mat-equacoes",
+  "note": null
+ },
+ "vunesp-cetesb-2013-esc#34": {
+  "topic": "mat-equacoes",
+  "note": null
+ },
+ "vunesp-cetesb-2013-esc#35": {
+  "topic": "mat-equacoes",
+  "note": null
+ },
+ "vunesp-cetesb-2013-esc#37": {
+  "topic": "X",
+  "note": null
+ },
+ "vunesp-cetesb-2013-esc#38": {
+  "topic": "X",
+  "note": null
+ },
+ "vunesp-cetesb-2013-esc#39": {
+  "topic": "X",
+  "note": null
+ },
+ "vunesp-cetesb-2013-esc#40": {
+  "topic": "X",
+  "note": null
+ },
+ "vunesp-cetesb-2013-esc#41": {
+  "topic": "X",
+  "note": null
+ },
+ "vunesp-cetesb-2013-esc#42": {
+  "topic": "X",
+  "note": null
+ },
+ "vunesp-cetesb-2013-esc#43": {
+  "topic": "rl-sequencias",
+  "note": null
+ },
+ "vunesp-cetesb-2013-esc#46": {
+  "topic": "mat-operacoes-racionais",
+  "note": null
+ },
+ "fcc-trt4-2022#46": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2022#47": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2022#48": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2022#49": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2022#50": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2022#51": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2022#52": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2022#53": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2022#54": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2022#55": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2022#56": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2022#57": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2022#58": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2022#59": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2022#60": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-manausprev-2021#49": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-manausprev-2021#50": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-manausprev-2021#51": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-manausprev-2021#52": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-manausprev-2021#53": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-manausprev-2021#54": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-manausprev-2021#55": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-manausprev-2021#56": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-manausprev-2021#57": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-manausprev-2021#58": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-manausprev-2021#59": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-manausprev-2021#60": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2015#46": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2015#47": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2015#48": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2015#49": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2015#50": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2015#51": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2015#52": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2015#53": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2015#54": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2015#55": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2015#56": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2015#57": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2015#58": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2015#59": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2015#60": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2011#37": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2011#38": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2011#39": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2011#40": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2011#41": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2011#42": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2011#43": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2011#44": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2011#45": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2011#46": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2011#47": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2011#48": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2011#49": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-trt4-2011#50": {
+  "topic": "fora",
+  "note": null
+ }
+}

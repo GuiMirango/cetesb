@@ -1,0 +1,69 @@
+{
+ "fcc-manausprev-2021#17": {
+  "statement": "Admita que a média móvel diária do número de casos registrados de uma doença seja calculada pela média aritmética simples do número de casos registrados no dia com os números de registros de casos dos quatro dias anteriores. Observe a tabela com os registros diários dos casos de uma doença e da média móvel diária, sendo que <b>x</b> e <b>y</b> representam números inteiros positivos. \n\n| | Domingo | 2ª feira | 3ª feira | 4ª feira | 5ª feira | 6ª feira | Sábado |\n|---|---|---|---|---|---|---|---|\n| Número de registros diário | 19 | 26 | 28 | 26 | 31 | <b>x</b> | 31 |\n| Média móvel diária | 23 | 23 | 24 | 24 | <b>y</b> | 27 | 28 |\n\nSabendo que a média aritmética simples de um conjunto de cinco números é igual à soma desses cinco números dividida por 5, na situação descrita, x − y é igual a"
+ },
+ "fcc-bb-2013#45": {
+  "statement": "A tabela abaixo apresenta em sua primeira coluna uma relação contendo as três “estratégias genéricas” que um banco pode escolher, a fim de enfrentar a concorrência. A segunda coluna apresenta três ações ligadas a cada uma delas. \n\n| Estratégias Competitivas | Ações |\n|---|---|\n| I. Liderança no custo | 1. Fusão bancária total |\n| II. Diferenciação | 2. Privilégio ao financiamento rural |\n| III. Enfoque | 3. Criação de produto considerado único |\n\nAs estratégias e suas respectivas ações estão corretamente correlacionadas em:"
+ },
+ "fcc-cremesp-2016#22": {
+  "statement": "“O <b>fator de correção de alimentos</b> é uma constante (diferente para cada tipo de alimento) que é utilizada para determinar a quantidade certa de alimentos a serem comprados bem como avaliar seu preço real, considerando as perdas que ocorrem durante o preparo. O fator de correção (FC) é a razão entre o peso bruto (PB) e o peso líquido (PL) do ingrediente: FC = PB/PL. Por exemplo, quando descascamos 1.000 g de maçã (PB), obtemos 800 g de polpa (PL) e 200 g de cascas e miolos. Para a maçã, temos, portanto, FC = 1,25.” (Adaptado de: Fator de Correção de Alimentos. <b>Mundo Cozinha</b>. Disponível em: <http://mundocozinha.blogspot.com.br. Acesso em: 15 out. 2016) Suponha que, para fazer determinada receita, sejam necessários 800 g de camarões limpos (sem cabeça e sem casca), ou seja, 800 g é o peso líquido demandado. Observe a tabela: \n\n| Alimento | FC | Preço por kg |\n|---|---|---|\n| Camarão inteiro (com casca e cabeça) | 2,75 | R$ 30,00 |\n| Camarão sem cabeça (com casca) | 1,60 | R$ 50,00 |\n\nCom a ajuda da tabela, pode-se calcular a quantidade correta de camarão inteiro ou de camarão sem cabeça a ser comprada. Então, levando em conta os preços dessas duas opções, para se fazer a receita, pode-se concluir que é mais barato comprar o camarão"
+ },
+ "vunesp-cetesb-2013#24": {
+  "statement": "Em uma jarra de fundo quadrado, medindo 8 cm de lado e 30 cm de altura, foram despejadas 5 canecas, todas contendo 320 mL de água, fazendo com que a jarra não ficasse totalmente cheia, conforme mostra a figura. [Figura na prova: jarra de base 8 cm × 8 cm e altura 30 cm; d é a distância entre o nível da água e a borda superior.] A distância d, em cm, entre o nível da água na jarra e a borda superior é",
+  "adapted": "descrição da figura entre colchetes"
+ },
+ "vunesp-cetesb-2013#9": {
+  "statement": "Leia o cartum de Pancho. (http://www.gazetadopovo.com.br)\n\n[Fala do personagem no cartum:] “Eu, literalmente, vivia na fossa. ________ trabalhava em higienização subterrânea.”\n\nAssinale a alternativa cuja expressão completa corretamente a lacuna, sem alterar o sentido da fala do personagem.",
+  "adapted": "fala do cartum transcrita"
+ },
+ "fcc-sabesp-2018#20": {
+  "options": {
+   "A": "12.370/9 − 12.370/10",
+   "B": "12.370/10 − 12.370/9",
+   "C": "12.370/10 ÷ 5",
+   "D": "12.370/10",
+   "E": "12.370/9"
+  }
+ },
+ "fcc-metro-2014-aa#23": {
+  "statement": "Se P e Q são números distintos do conjunto {−9/20, −2/3, −3/5}, então o maior valor possível de P − Q é:",
+  "options": {
+   "A": "3/20.",
+   "B": "13/60.",
+   "C": "−21/20.",
+   "D": "−19/15.",
+   "E": "3/10."
+  }
+ },
+ "fcc-metro-2014-aa#24": {
+  "statement": "O resultado da expressão:\n\n(4 − 7)<sup>2</sup> · (4 − 6)<sup>3</sup> · (4 − 5)<sup>4</sup> − (5 − 8)<sup>2</sup> · (5 − 7)<sup>3</sup> · (5 − 6)<sup>5</sup>\n\né igual a"
+ },
+ "fcc-metro-2014-aa#25": {
+  "statement": "O algarismo da milhar do resultado da soma\n\n6 + 66 + 666 + 6666 + 66666 + 666666 + 6666666 + 66666666 + 666666666\n\né igual a"
+ },
+ "fcc-metro-2014-aa#31": {
+  "statement": "O diagrama indica a distribuição de atletas da delegação de um país nos jogos universitários por medalha conquistada. Sabe-se que esse país conquistou medalhas apenas em modalidades individuais. Sabe-se ainda que cada atleta da delegação desse país que ganhou uma ou mais medalhas não ganhou mais de uma medalha do mesmo tipo (ouro, prata, bronze). De acordo com o diagrama, por exemplo, 2 atletas da delegação desse país ganharam, cada um, apenas uma medalha de ouro.\n\n[Diagrama de Venn da prova, transcrito: Ouro, Prata e Bronze. Somente ouro: 2 · somente prata: 5 · somente bronze: 8 · ouro e prata (sem bronze): 1 · ouro e bronze (sem prata): 6 · prata e bronze (sem ouro): 4 · ouro, prata e bronze: 3]\n\nA análise adequada do diagrama permite concluir corretamente que o número de medalhas conquistadas por esse país nessa edição dos jogos universitários foi de",
+  "adapted": "diagrama transcrito em texto"
+ },
+ "fcc-cremesp-2016#20": {
+  "statement": "“No ano de 2013, o ganhador misterioso de Ponta Grossa – PR foi premiado com 23 milhões de reais, porém jamais foi buscar seu prêmio de loteria. Muitas teorias envolvem essa história, de morte até distração de jamais ter conferido. Não se sabe quem foi ou quem é o possível sortudo ou azarado, mas se sabe que um prêmio desses aplicado na poupança, na época, renderia 300 mil em apenas três meses.” (PEDRADA, J. Oito ganhadores de loteria que perderam todo dinheiro. Mega Curioso, 11/03/2015. Disponível em: http://www.megacurioso.com.br/ Acesso em: 15 out. 2016)\n\nConsiderando que a poupança tenha operado, em 2013, com uma mesma taxa mensal de rendimento em regime de juros compostos, usando as informações contidas no texto, é correto concluir que essa taxa mensal era de\n\n<b>Dados:</b> Use ∛1,013 = 1,0043",
+  "options": {
+   "A": "4,3%.",
+   "B": "0,53%.",
+   "C": "1,3%.",
+   "D": "0,13%.",
+   "E": "0,43%."
+  }
+ },
+ "fcc-cremesp-2016#27": {
+  "statement": "A cada rodada de um jogo, o jogador da vez tira uma carta-desafio. Então, deve decidir se joga dois dados com dez faces cada (D10) ou se joga um único dado com 20 faces (D20). Todos os dados têm faces equiprováveis entre si.\n\n[Figura na prova: dois dados, cada um com 10 faces numeradas de 01 a 10; um dado com 20 faces numeradas de 01 a 20.]\n\nO objetivo é cumprir o desafio contido na carta, a partir da pontuação do D20 ou da soma dos pontos dos dois dados D10. Numa determinada rodada, a carta sorteada continha o desafio “Obter mais do que 7”. Nesse caso, a melhor estratégia é jogar",
+  "adapted": "Figura dos dados descrita em texto."
+ },
+ "fcc-cremesp-2016#28": {
+  "statement": "O Jogo das Diferenças é jogado com 48 cartas todas distintas entre si, em função dos atributos: família (naipe), figura, cor e tamanho da figura.\n− Figura: círculos, quadrados, triângulos e estrelas;\n− Cores: branca, cinza e preta;\n− Tamanhos: grande e pequeno;\n− Família: A ou B\n\nCada jogador coloca uma carta na mesa, de modo que ela tenha exatamente três atributos diferentes da carta anteriormente colocada na mesa. Ganha quem primeiro se livrar de todas as suas cartas.\n\nEstavam jogando três jogadores e, até dado momento, a sequência de cartas colocadas na mesa foi essa:\n\n| Ordem | Jogador | Família | Figura | Cor | Tamanho |\n|---|---|---|---|---|---|\n| 1ª jogada | Jogador 1 | A | triângulo | preta | grande |\n| 1ª jogada | Jogador 2 | B | triângulo | branca | pequeno |\n| 1ª jogada | Jogador 3 | B | círculo | cinza | grande |\n| 2ª jogada | Jogador 1 | B | quadrado | branca | grande |\n| 2ª jogada | Jogador 2 | B | estrela | preta | pequeno |\n| 2ª jogada | Jogador 3 | A | estrela | cinza | grande |\n| 3ª jogada | Jogador 1 | A | círculo | preta | pequeno |\n\nAlguém errou e ninguém percebeu. Foi o jogador:",
+  "adapted": "As cartas desenhadas na prova foram transcritas em tabela."
+ },
+ "fcc-bb-2013#22": {
+  "statement": "Ao final do atendimento por telefone, o usuário de um serviço é convidado a atribuir nota de 1 a 5 para o atendimento, sendo 1 a nota atribuída ao péssimo atendimento e 5 a nota ao atendimento excelente. Ao final de um dia de atendimentos, os seguintes dados foram tabulados:\n\n| Retorno do usuário (notas) | Total de usuários | Cálculos auxiliares |\n|---|---|---|\n| 1 | 12 | 1 × 12 = 12 |\n| 2 | 30 | 2 × 30 = 60 |\n| 3 | 48 | 3 × 48 = 144 |\n| 4 | 21 | 4 × 21 = 84 |\n| 5 | 9 | 5 × 9 = 45 |\n| Não responderam à pesquisa | 80 | Total = 345 |\n| TOTAL | 200 | |\n\nA média de notas dadas pelos usuários que responderam à pesquisa foi"
+ }
+}
