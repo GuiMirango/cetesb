@@ -83,7 +83,7 @@ de meu bairro.
 (http://www.releituras.com/rubembraga_meuideal.asp. Adaptado)','{"A": "o fato de presenciar a briga de um casal.", "B": "um desconhecido que encontrou na rua.", "C": "o sonho de ser um autor conhecido mundialmente.", "D": "a tristeza de uma moça doente e sozinha.", "E": "a ambição de escrever em vários idiomas."}'::jsonb,'D','A crônica de Rubem Braga (''A minha glória literária'') começa com a moça triste e doente. É ela que desperta no autor o desejo de escrever uma história capaz de alegrar.
 
 Gabarito oficial da banca: D.
-Prova original: https://www.estudegratis.com.br/images/provas/25062-vunesp-2013-cetesb-escriturario-prova.pdf','{}'::jsonb,'Tema caiu 52× em 12 das 16 provas analisadas','VUNESP · CETESB 2013 · Escriturário · Questão 17 (prova da própria CETESB)',2,true,'vunesp-cetesb-2013-esc',17,'[]'::jsonb,NULL,NULL,'A crônica de Rubem Braga (''A minha glória literária'') começa com a moça triste e doente. É ela que desperta no autor o desejo de escrever uma história capaz de alegrar.'),
+Prova original: https://www.estudegratis.com.br/images/provas/25062-vunesp-2013-cetesb-escriturario-prova.pdf','{}'::jsonb,'Tema caiu 51× em 12 das 16 provas analisadas','VUNESP · CETESB 2013 · Escriturário · Questão 17 (prova da própria CETESB)',2,true,'vunesp-cetesb-2013-esc',17,'[]'::jsonb,NULL,NULL,'A crônica de Rubem Braga (''A minha glória literária'') começa com a moça triste e doente. É ela que desperta no autor o desejo de escrever uma história capaz de alegrar.'),
 ('vunesp-cetesb-2013-esc#18','lp','lp-interpretacao','O autor quer escrever uma história capaz de','Leia a crônica de Rubem Braga para responder às questões de
 números 17 a 23.
 Meu Ideal Seria Escrever...
@@ -128,7 +128,7 @@ de meu bairro.
 (http://www.releituras.com/rubembraga_meuideal.asp. Adaptado)','{"A": "levar à contemplação e promover o autoconhecimento.", "B": "provocar o riso e despertar a alegria nas pessoas.", "C": "estimular o raciocínio e desenvolver o pensamento lógico.", "D": "exaltar sua pátria e disseminar o sentimento patriótico.", "E": "descrever o sofrimento humano e fomentar a compaixão."}'::jsonb,'B','O autor quer uma história engraçada que faça as pessoas rirem e se alegrarem, inclusive a moça doente, os casais brigados e os presos.
 
 Gabarito oficial da banca: B.
-Prova original: https://www.estudegratis.com.br/images/provas/25062-vunesp-2013-cetesb-escriturario-prova.pdf','{}'::jsonb,'Tema caiu 52× em 12 das 16 provas analisadas','VUNESP · CETESB 2013 · Escriturário · Questão 18 (prova da própria CETESB)',2,true,'vunesp-cetesb-2013-esc',18,'[]'::jsonb,NULL,NULL,'O autor quer uma história engraçada que faça as pessoas rirem e se alegrarem, inclusive a moça doente, os casais brigados e os presos.'),
+Prova original: https://www.estudegratis.com.br/images/provas/25062-vunesp-2013-cetesb-escriturario-prova.pdf','{}'::jsonb,'Tema caiu 51× em 12 das 16 provas analisadas','VUNESP · CETESB 2013 · Escriturário · Questão 18 (prova da própria CETESB)',2,true,'vunesp-cetesb-2013-esc',18,'[]'::jsonb,NULL,NULL,'O autor quer uma história engraçada que faça as pessoas rirem e se alegrarem, inclusive a moça doente, os casais brigados e os presos.'),
 ('vunesp-cetesb-2013-esc#19','lp','lp-regencia','Considerando as regras de regência verbal, assinale a alternativa que substitui corretamente a expressão destacada em – ... e que um, ouvindo aquele riso do outro, <u>se lembrasse do</u> alegre tempo de namoro...','Leia a crônica de Rubem Braga para responder às questões de
 números 17 a 23.
 Meu Ideal Seria Escrever...
@@ -341,7 +341,7 @@ uma rede virtual para agregar grupos semelhantes. “É uma maneira
 de expandir o resultado social de nossa atividade”, diz Rocha.
 (Lucas Frasão, O Estado de S.Paulo. 25 set. 2009. Adaptado)','{"A": "ao conjunto de obras artísticas criadas, por um grupo de entidades filantrópicas, para promover transformações na área social.", "B": "ao diálogo cultural que surge, a partir de 1992, entre sustentabilidade e relações humanas, promovido por artistas do mundo todo.", "C": "às pesquisas feitas por Sacha Kogan, comprovando que a arte acompanha as mudanças climáticas dos países.", "D": "ao processo de mudanças ocorridas após a Eco-92, no Rio, no tocante à qualidade das obras artísticas.", "E": "à aproximação entre arte e desenvolvimento sustentável, o que acarreta uma preocupação dos artistas com a preservação do meio-ambiente."}'::jsonb,'E','Sustentabilidade artística é a aproximação entre arte e desenvolvimento sustentável, com os artistas preocupados com o meio ambiente.
 
-Gabarito oficial da banca: E.','{}'::jsonb,'Tema caiu 52× em 12 das 16 provas analisadas','VUNESP · CETESB 2009 · Técnico Administrativo · Questão 1 (prova da própria CETESB)',2,true,'vunesp-cetesb-2009',1,'[]'::jsonb,NULL,NULL,'Sustentabilidade artística é a aproximação entre arte e desenvolvimento sustentável, com os artistas preocupados com o meio ambiente.'),
+Gabarito oficial da banca: E.','{}'::jsonb,'Tema caiu 51× em 12 das 16 provas analisadas','VUNESP · CETESB 2009 · Técnico Administrativo · Questão 1 (prova da própria CETESB)',2,true,'vunesp-cetesb-2009',1,'[]'::jsonb,NULL,NULL,'Sustentabilidade artística é a aproximação entre arte e desenvolvimento sustentável, com os artistas preocupados com o meio ambiente.'),
 ('vunesp-cetesb-2009#2','lp','lp-interpretacao','Segundo o autor do texto, pode-se concluir que','LÍNGUA PORTUGUESA
 Leia o texto para responder às questões de números 01 a 10.
 A arte em defesa da proteção ambiental
@@ -383,7 +383,7 @@ uma rede virtual para agregar grupos semelhantes. “É uma maneira
 de expandir o resultado social de nossa atividade”, diz Rocha.
 (Lucas Frasão, O Estado de S.Paulo. 25 set. 2009. Adaptado)','{"A": "o debate acerca da sustentabilidade tem gerado muitas controvérsias, no mundo todo.", "B": "muitos artistas suíços estão empenhados em melhorar o tratamento dado a algumas obras de arte.", "C": "manifestações artísticas devem estar atreladas a ideias sustentáveis, pois a arte pode colaborar para a melhoria das relações humanas.", "D": "há muitas instituições que mantêm programas de debates culturais com jovens de baixa renda.", "E": "a ONG Doutores da Alegria mantém uma equipe cujo objetivo é oportunizar jovens de baixa renda a aprenderem música."}'::jsonb,'C','O texto defende que a arte ligada a ideias sustentáveis pode contribuir para melhorar as relações humanas. As outras alternativas trazem dados que não estão no texto.
 
-Gabarito oficial da banca: C.','{}'::jsonb,'Tema caiu 52× em 12 das 16 provas analisadas','VUNESP · CETESB 2009 · Técnico Administrativo · Questão 2 (prova da própria CETESB)',2,true,'vunesp-cetesb-2009',2,'[]'::jsonb,NULL,NULL,'O texto defende que a arte ligada a ideias sustentáveis pode contribuir para melhorar as relações humanas. As outras alternativas trazem dados que não estão no texto.'),
+Gabarito oficial da banca: C.','{}'::jsonb,'Tema caiu 51× em 12 das 16 provas analisadas','VUNESP · CETESB 2009 · Técnico Administrativo · Questão 2 (prova da própria CETESB)',2,true,'vunesp-cetesb-2009',2,'[]'::jsonb,NULL,NULL,'O texto defende que a arte ligada a ideias sustentáveis pode contribuir para melhorar as relações humanas. As outras alternativas trazem dados que não estão no texto.'),
 ('vunesp-cetesb-2009#3','lp','lp-pronomes','A expressão <u>àquela época</u>, no texto, refere-se','LÍNGUA PORTUGUESA
 Leia o texto para responder às questões de números 01 a 10.
 A arte em defesa da proteção ambiental
@@ -601,7 +601,7 @@ uma rede virtual para agregar grupos semelhantes. “É uma maneira
 de expandir o resultado social de nossa atividade”, diz Rocha.
 (Lucas Frasão, O Estado de S.Paulo. 25 set. 2009. Adaptado)','{"A": "correto, porque é normal separar com vírgula o substantivo próprio do verbo.", "B": "incorreto, porque separa do núcleo do sujeito o seu complemento.", "C": "correto, porque indica a omissão de um verbo.", "D": "incorreto, porque separa o substantivo do seu respectivo adjetivo.", "E": "incorreto, porque separa o sujeito de seu verbo."}'::jsonb,'E','Não se separa sujeito (''O artista George Steinmann'') de seu verbo (''produziu'') por vírgula. Regra de ouro da pontuação.
 
-Gabarito oficial da banca: E.','{}'::jsonb,'Tema caiu 9× em 8 das 16 provas analisadas','VUNESP · CETESB 2009 · Técnico Administrativo · Questão 8 (prova da própria CETESB)',2,true,'vunesp-cetesb-2009',8,'[]'::jsonb,NULL,NULL,'Não se separa sujeito (''O artista George Steinmann'') de seu verbo (''produziu'') por vírgula. Regra de ouro da pontuação.'),
+Gabarito oficial da banca: E.','{}'::jsonb,'Tema caiu 10× em 8 das 16 provas analisadas','VUNESP · CETESB 2009 · Técnico Administrativo · Questão 8 (prova da própria CETESB)',2,true,'vunesp-cetesb-2009',8,'[]'::jsonb,NULL,NULL,'Não se separa sujeito (''O artista George Steinmann'') de seu verbo (''produziu'') por vírgula. Regra de ouro da pontuação.'),
 ('vunesp-cetesb-2009#9','lp','lp-tempos-modos','Em – “<u>Vemos uma nova imagem do mundo, na qual a arte procura o seu lugar”, ...–</u> alterando-se a frase para um sentido de probabilidade futura, tem-se:','LÍNGUA PORTUGUESA
 Leia o texto para responder às questões de números 01 a 10.
 A arte em defesa da proteção ambiental
@@ -733,7 +733,7 @@ Como eles reduzem a quantidade de luz que chega à superfície
 terrestre, ajudariam a diminuir a temperatura global em até 1 grau.
 (Circe Bonatelli- Superinteressante. out. 2009. Adaptado)','{"A": "porque as partículas suspensas no ar rebatem os raios do sol.", "B": "devido à camada de moléculas de oxigênio que há na atmosfera.", "C": "porque os níveis de poluentes estão diminuindo.", "D": "por causa das mudanças climáticas em todo o planeta.", "E": "por causa do desequilíbrio na atmosfera que altera a luz que chega à Terra."}'::jsonb,'E','O texto explica que os aerossóis da poluição desequilibram a atmosfera e alteram a luz que chega à Terra, o que deixa o céu menos azul.
 
-Gabarito oficial da banca: E.','{}'::jsonb,'Tema caiu 52× em 12 das 16 provas analisadas','VUNESP · CETESB 2009 · Técnico Administrativo · Questão 14 (prova da própria CETESB)',2,true,'vunesp-cetesb-2009',14,'[]'::jsonb,NULL,NULL,'O texto explica que os aerossóis da poluição desequilibram a atmosfera e alteram a luz que chega à Terra, o que deixa o céu menos azul.'),
+Gabarito oficial da banca: E.','{}'::jsonb,'Tema caiu 51× em 12 das 16 provas analisadas','VUNESP · CETESB 2009 · Técnico Administrativo · Questão 14 (prova da própria CETESB)',2,true,'vunesp-cetesb-2009',14,'[]'::jsonb,NULL,NULL,'O texto explica que os aerossóis da poluição desequilibram a atmosfera e alteram a luz que chega à Terra, o que deixa o céu menos azul.'),
 ('vunesp-cetesb-2009#15','lp','lp-interpretacao','Pode-se afirmar que o excesso de aerossóis na atmosfera','Leia o texto para responder às questões de números 14 a 18.
 O céu está ficando menos azul
 Você já teve a impressão de que o céu está menos azul? Segundo
@@ -766,7 +766,7 @@ Como eles reduzem a quantidade de luz que chega à superfície
 terrestre, ajudariam a diminuir a temperatura global em até 1 grau.
 (Circe Bonatelli- Superinteressante. out. 2009. Adaptado)','{"A": "ocasiona mudança no colorido do céu.", "B": "provoca a alteração da incidência dos raios solares.", "C": "provoca queimadas e aumenta o dióxido de carbono.", "D": "acarreta aumento na temperatura em vários graus.", "E": "impede que os raios solares aqueçam a Terra.3."}'::jsonb,'A','O excesso de aerossóis muda o colorido do céu, que fica leitoso e menos azul.
 
-Gabarito oficial da banca: A.','{}'::jsonb,'Tema caiu 52× em 12 das 16 provas analisadas','VUNESP · CETESB 2009 · Técnico Administrativo · Questão 15 (prova da própria CETESB)',2,true,'vunesp-cetesb-2009',15,'[]'::jsonb,NULL,NULL,'O excesso de aerossóis muda o colorido do céu, que fica leitoso e menos azul.'),
+Gabarito oficial da banca: A.','{}'::jsonb,'Tema caiu 51× em 12 das 16 provas analisadas','VUNESP · CETESB 2009 · Técnico Administrativo · Questão 15 (prova da própria CETESB)',2,true,'vunesp-cetesb-2009',15,'[]'::jsonb,NULL,NULL,'O excesso de aerossóis muda o colorido do céu, que fica leitoso e menos azul.'),
 ('vunesp-cetesb-2009#16','lp','lp-semantica','Em – Mas alguns cientistas <u>especulam</u> que os aerossóis possam ter também um efeito positivo. – a expressão destacada pode ser substituída, sem alteração de sentido, por:','Leia o texto para responder às questões de números 14 a 18.
 O céu está ficando menos azul
 Você já teve a impressão de que o céu está menos azul? Segundo

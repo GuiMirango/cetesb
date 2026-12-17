@@ -1,6 +1,6 @@
 {
  "lp-interpretacao": {
-  "hits": 52,
+  "hits": 51,
   "provas": 12,
   "refs": [
    "FCC TRT-4 (RS) 2022 (Técnico Judiciário – Área Administrativa) Q2",
@@ -27,7 +27,6 @@
    "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q11",
    "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q12",
    "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q14",
-   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q15",
    "FCC Banco do Brasil 2013 (Escriturário) Q1",
    "FCC Banco do Brasil 2013 (Escriturário) Q2",
    "FCC Banco do Brasil 2013 (Escriturário) Q7",
@@ -81,7 +80,6 @@
    "fcc-metro-2014-aa#11",
    "fcc-metro-2014-aa#12",
    "fcc-metro-2014-aa#14",
-   "fcc-metro-2014-aa#15",
    "fcc-bb-2013#1",
    "fcc-bb-2013#2",
    "fcc-bb-2013#7",
@@ -110,7 +108,7 @@
    "vunesp-cetesb-2009#14",
    "vunesp-cetesb-2009#15"
   ],
-  "fcc_hits": 39,
+  "fcc_hits": 38,
   "cetesb_hits": 13
  },
  "lp-crase": {
@@ -190,13 +188,14 @@
   "cetesb_hits": 3
  },
  "lp-pontuacao": {
-  "hits": 9,
+  "hits": 10,
   "provas": 8,
   "refs": [
    "FCC Manaus Previdência (Manausprev) 2021 (Técnico Previdenciário – Especialidade Administrativa) Q10",
    "FCC SABESP 2018 (Técnico em Gestão 01) Q2",
    "FCC CREMESP 2016 (Oficial Administrativo – Área Administrativa) Q10",
    "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q7",
+   "FCC Metrô-SP 2014 (Assistente Administrativo Júnior) Q15",
    "FCC Banco do Brasil 2013 (Escriturário) Q5",
    "VUNESP CETESB 2013 (Técnico Administrativo) Q17",
    "FCC TRT-4 (RS) 2011 (Técnico Judiciário – Área Administrativa) Q8",
@@ -208,13 +207,14 @@
    "fcc-sabesp-2018#2",
    "fcc-cremesp-2016#10",
    "fcc-metro-2014-aa#7",
+   "fcc-metro-2014-aa#15",
    "fcc-bb-2013#5",
    "vunesp-cetesb-2013#17",
    "fcc-trt4-2011#8",
    "fcc-trt4-2011#9",
    "vunesp-cetesb-2009#8"
   ],
-  "fcc_hits": 7,
+  "fcc_hits": 8,
   "cetesb_hits": 2
  },
  "lp-pronomes": {

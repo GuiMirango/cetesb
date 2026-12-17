@@ -36,7 +36,7 @@ Sou um pobre menino... acreditai…
 Que envelheceu, um dia, de repente!...
 (QUINTANA, Mario. Melhores poemas. São Paulo: Global, 2005)','{"A": "resignado.", "B": "contraditório.", "C": "satírico.", "D": "nostálgico.", "E": "irônico."}'::jsonb,'D','O eu lírico recorda com saudade os dias da infância e quer ''os meus brinquedos novamente''. Isso é nostalgia, a saudade de um passado idealizado.
 
-Gabarito oficial da banca: D.','{}'::jsonb,'Tema caiu 52× em 12 das 16 provas analisadas','FCC · TRT-4 (RS) 2022 · Técnico Judiciário – Área Administrativa · Questão 2',2,true,'fcc-trt4-2022',2,'[]'::jsonb,NULL,NULL,'O eu lírico recorda com saudade os dias da infância e quer ''os meus brinquedos novamente''. Isso é nostalgia, a saudade de um passado idealizado.'),
+Gabarito oficial da banca: D.','{}'::jsonb,'Tema caiu 51× em 12 das 16 provas analisadas','FCC · TRT-4 (RS) 2022 · Técnico Judiciário – Área Administrativa · Questão 2',2,true,'fcc-trt4-2022',2,'[]'::jsonb,NULL,NULL,'O eu lírico recorda com saudade os dias da infância e quer ''os meus brinquedos novamente''. Isso é nostalgia, a saudade de um passado idealizado.'),
 ('fcc-trt4-2022#3','lp','lp-interpretacao','No poema, o eu lírico dirige-se explicitamente a seu leitor no seguinte verso:','Português
 Atenção: Para responder às questões de números 01 a 04, considere o poema de Mario Quintana.
 Recordo ainda... e nada mais me importa…
@@ -55,7 +55,7 @@ Sou um pobre menino... acreditai…
 Que envelheceu, um dia, de repente!...
 (QUINTANA, Mario. Melhores poemas. São Paulo: Global, 2005)','{"A": "Eu quero os meus brinquedos novamente! (4ª estrofe)", "B": "Estrada afora após segui... Mas, ai, (3ª estrofe)", "C": "Recordo ainda... e nada mais me importa... (1ª estrofe)", "D": "E eu pendurei na galharia torta (2ª estrofe)", "E": "Sou um pobre menino... acreditai… (4ª estrofe)"}'::jsonb,'E','''acreditai'' é imperativo na 2ª pessoa do plural (vós), um apelo direto ao leitor, o mesmo ''vos'' de ''Não vos iluda''. As demais opções são narração ou desabafo em 1ª pessoa.
 
-Gabarito oficial da banca: E.','{}'::jsonb,'Tema caiu 52× em 12 das 16 provas analisadas','FCC · TRT-4 (RS) 2022 · Técnico Judiciário – Área Administrativa · Questão 3',2,true,'fcc-trt4-2022',3,'[]'::jsonb,NULL,NULL,'''acreditai'' é imperativo na 2ª pessoa do plural (vós), um apelo direto ao leitor, o mesmo ''vos'' de ''Não vos iluda''. As demais opções são narração ou desabafo em 1ª pessoa.'),
+Gabarito oficial da banca: E.','{}'::jsonb,'Tema caiu 51× em 12 das 16 provas analisadas','FCC · TRT-4 (RS) 2022 · Técnico Judiciário – Área Administrativa · Questão 3',2,true,'fcc-trt4-2022',3,'[]'::jsonb,NULL,NULL,'''acreditai'' é imperativo na 2ª pessoa do plural (vós), um apelo direto ao leitor, o mesmo ''vos'' de ''Não vos iluda''. As demais opções são narração ou desabafo em 1ª pessoa.'),
 ('fcc-trt4-2022#4','lp','lp-conectivos','Em <u>Embora</u> idade e senso eu aparente, / Não vos iluda o velho que aqui vai: (3ª estrofe), o termo sublinhado pode ser substituído, sem prejuízo para o sentido, por:','Português
 Atenção: Para responder às questões de números 01 a 04, considere o poema de Mario Quintana.
 Recordo ainda... e nada mais me importa…
@@ -623,7 +623,7 @@ estou meio envergonhado.
 (ANDRADE, Carlos Drummond de. Cadeira de balanço. São Paulo: Companhia das Letras, 2020)','{"A": "indiferente.", "B": "orgulhoso.", "C": "amargurado.", "D": "aliviado.", "E": "indignado."}'::jsonb,'C','O homem relembra, com melancolia, o que viveu na casa e diz que ''rompeu-se um laço, mais do que isso, uma fibra''. Revela amargura, e não indiferença ou alívio.
 
 Gabarito oficial da banca: C.
-Prova original: https://repositorio22.wordpress.com/wp-content/uploads/2026/05/fcc-2021-manausprev-tecnico-previdenciario-especialidade-administrativa-prova.pdf','{}'::jsonb,'Tema caiu 52× em 12 das 16 provas analisadas','FCC · Manaus Previdência (Manausprev) 2021 · Técnico Previdenciário – Especialidade Administrativa · Questão 1',2,true,'fcc-manausprev-2021',1,'[]'::jsonb,NULL,NULL,'O homem relembra, com melancolia, o que viveu na casa e diz que ''rompeu-se um laço, mais do que isso, uma fibra''. Revela amargura, e não indiferença ou alívio.'),
+Prova original: https://repositorio22.wordpress.com/wp-content/uploads/2026/05/fcc-2021-manausprev-tecnico-previdenciario-especialidade-administrativa-prova.pdf','{}'::jsonb,'Tema caiu 51× em 12 das 16 provas analisadas','FCC · Manaus Previdência (Manausprev) 2021 · Técnico Previdenciário – Especialidade Administrativa · Questão 1',2,true,'fcc-manausprev-2021',1,'[]'::jsonb,NULL,NULL,'O homem relembra, com melancolia, o que viveu na casa e diz que ''rompeu-se um laço, mais do que isso, uma fibra''. Revela amargura, e não indiferença ou alívio.'),
 ('fcc-manausprev-2021#2','lp','lp-interpretacao','Na crônica, o homem dirige-se diretamente a seu interlocutor no seguinte trecho:','Língua Portuguesa
 Atenção: Considere a crônica “Vende a casa”, de Carlos Drummond de Andrade, para responder às questões de números 1 a 10.
 1. O homem falou:
@@ -661,7 +661,7 @@ estou meio envergonhado.
 (ANDRADE, Carlos Drummond de. Cadeira de balanço. São Paulo: Companhia das Letras, 2020)','{"A": "Hoje não se vê nada em redor, mas a pérgula é a mesma. (3º parágrafo)", "B": "Certa madrugada acordamos com a cachoeira no quarto. (6º parágrafo)", "C": "Era seu ingênuo divertimento. (7º parágrafo)", "D": "Agora temos de fechar e sair; vendi a casa. (9º parágrafo)", "E": "Agora veja o que está se passando. (10º parágrafo)"}'::jsonb,'E','''Agora veja'' é verbo no imperativo dirigido ao interlocutor (''você''), uma marca de função conativa e diálogo direto.
 
 Gabarito oficial da banca: E.
-Prova original: https://repositorio22.wordpress.com/wp-content/uploads/2026/05/fcc-2021-manausprev-tecnico-previdenciario-especialidade-administrativa-prova.pdf','{}'::jsonb,'Tema caiu 52× em 12 das 16 provas analisadas','FCC · Manaus Previdência (Manausprev) 2021 · Técnico Previdenciário – Especialidade Administrativa · Questão 2',2,true,'fcc-manausprev-2021',2,'[]'::jsonb,NULL,NULL,'''Agora veja'' é verbo no imperativo dirigido ao interlocutor (''você''), uma marca de função conativa e diálogo direto.'),
+Prova original: https://repositorio22.wordpress.com/wp-content/uploads/2026/05/fcc-2021-manausprev-tecnico-previdenciario-especialidade-administrativa-prova.pdf','{}'::jsonb,'Tema caiu 51× em 12 das 16 provas analisadas','FCC · Manaus Previdência (Manausprev) 2021 · Técnico Previdenciário – Especialidade Administrativa · Questão 2',2,true,'fcc-manausprev-2021',2,'[]'::jsonb,NULL,NULL,'''Agora veja'' é verbo no imperativo dirigido ao interlocutor (''você''), uma marca de função conativa e diálogo direto.'),
 ('fcc-manausprev-2021#3','lp','lp-semantica','A personificação é um recurso expressivo que consiste em pensar seres inanimados ou irracionais como se eles fossem humanos, atribuindo-lhes linguagem, sentimentos e ações típicos dos seres humanos. Ocorre esse recurso expressivo em:','Língua Portuguesa
 Atenção: Considere a crônica “Vende a casa”, de Carlos Drummond de Andrade, para responder às questões de números 1 a 10.
 1. O homem falou:
