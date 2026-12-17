@@ -59,11 +59,22 @@ Comportamento Organizacional 3 · Materiais e Logística 5 · Lei 13.303/2016 (a
 - Algumas questões vêm de leis correlatas (8.112, 8.666, 10.520). Elas aparecem marcadas como "correlata" porque o edital de 2026 cobra a Lei 13.303 e a Lei 10.520 foi revogada.
 - Metrô 2014 Almoxarifado, Q49: o gabarito oficial é 136, mas o enunciado admite 108. O ponto está anotado no comentário.
 
+
+### Aba Estudos (conteúdo por tópico)
+- O conteúdo programático do edital 2026 foi conferido com os tópicos do app. Faltava um item de Noções de Administração Pública ("Gestão de pessoas do quadro próprio e terceirizadas"), que foi criado.
+- Cada tópico tem agora:
+  - **"Como a banca cobrou"**, com o resumo das questões reais e a lista "Onde caiu";
+  - **"O que focar"**, em que cada ponto termina com "— caiu em: <prova> Q<n>" ou "— está no edital 2026; não caiu nas provas analisadas".
+- Os tópicos de cada matéria estão ordenados pelo que mais caiu.
+- Os tópicos do edital sem nenhuma questão real receberam questões inéditas, sempre rotuladas. Foram 10 novas, em `scripts/ineditas_extra.py`.
+- **Correlatas.** Direito Administrativo (Agentes) e Contratos caíram em provas sobre a Lei 8.112 e as Leis 8.666, 10.520 e 14.133. O texto do tópico avisa que a CETESB é celetista e que o edital cobra a Lei 13.303.
+- Script: `scripts/estudos.py` gera `load/15.sql`.
+
 Para regenerar os dados:
 
 ```
 cd seed/provas-reais/scripts
-python3 finalize.py && python3 bank.py && python3 gensql.py   # gera load/00..14.sql
+python3 buildcls.py && python3 finalize.py && python3 recur.py && python3 levels.py && python3 bank.py && python3 gensql.py && python3 estudos.py   # gera load/00..15.sql
 ```
 
 ## Observações de honestidade dos dados
