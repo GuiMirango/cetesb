@@ -35,13 +35,13 @@ rows=[]
 for x in D['questions']:
     e=EX[x['exam_id']]
     lab=x['source_label']
-    if e['banca']=='VUNESP': lab+=' (prova da própria CETESB)'
+    if e['orgao']=='CETESB': lab+=' (prova da própria CETESB'+(', concurso anterior pela FCC' if e['banca']=='FCC' else '')+')'
     if x['also_in']: lab+=' · Também caiu em: '+'; '.join(f"{e['orgao']} {e['ano']} – {a}" for a in x['also_in'])
     cm=CM.get(x['id'])
     expl=(cm+'\n\n' if cm else '')+f"Gabarito oficial da banca: {x['correct']}."
     if x['correlated_note']: expl+=f"\nAtenção: questão correlata — {x['correlated_note']}."
     if x['adapted_note']: expl+=f"\nAdaptação: {x['adapted_note']}"
-    if e['source_url']: expl+=f"\nProva original: {e['source_url']}"
+    if e['source_url']: expl+=f"\nProva original (cópia arquivada): {e['source_url']}"
     opts={k:disp(v) for k,v in x['options'].items()}
     rows.append(f"({q(x['id'])},{q(x['subject_id'])},{q(x['topic_id'])},{q(disp(x['statement']))},{q(plain(x['support_text']))},{j(opts)},{q(x['correct'])},{q(expl)},'{{}}'::jsonb,{q(badge(x['topic_id']))},{q(lab)},2,true,{q(x['exam_id'])},{x['question_number']},{j(x['also_in'])},{q(x['adapted_note'])},{q(x['correlated_note'])},{q(cm)})")
 COLS="id,subject_id,topic_id,statement,support_text,options,correct,explanation,wrong_explanations,badge,source_label,difficulty,is_real,exam_id,question_number,also_in,adapted_note,correlated_note,comment"

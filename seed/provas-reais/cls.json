@@ -2662,5 +2662,245 @@
  "fcc-trt4-2011#50": {
   "topic": "fora",
   "note": null
+ },
+ "fcc-cetesb-2024#1": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-cetesb-2024#2": {
+  "topic": "lp-conectivos",
+  "note": null
+ },
+ "fcc-cetesb-2024#3": {
+  "topic": "lp-reescrita",
+  "note": null
+ },
+ "fcc-cetesb-2024#4": {
+  "topic": "lp-pronomes",
+  "note": null
+ },
+ "fcc-cetesb-2024#5": {
+  "topic": "lp-morfossintaxe",
+  "note": null
+ },
+ "fcc-cetesb-2024#6": {
+  "topic": "lp-interpretacao",
+  "note": null
+ },
+ "fcc-cetesb-2024#7": {
+  "topic": "lp-semantica",
+  "note": null
+ },
+ "fcc-cetesb-2024#8": {
+  "topic": "lp-tempos-modos",
+  "note": null
+ },
+ "fcc-cetesb-2024#9": {
+  "topic": "lp-conectivos",
+  "note": null
+ },
+ "fcc-cetesb-2024#10": {
+  "topic": "lp-pontuacao",
+  "note": null
+ },
+ "fcc-cetesb-2024#11": {
+  "topic": "mat-tabelas-graficos",
+  "note": null
+ },
+ "fcc-cetesb-2024#12": {
+  "topic": "mat-medidas",
+  "note": null
+ },
+ "fcc-cetesb-2024#13": {
+  "topic": "mat-razao-proporcao",
+  "note": null
+ },
+ "fcc-cetesb-2024#14": {
+  "topic": "mat-equacoes",
+  "note": null
+ },
+ "fcc-cetesb-2024#15": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-cetesb-2024#16": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-cetesb-2024#17": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-cetesb-2024#18": {
+  "topic": "mat-medidas",
+  "note": null
+ },
+ "fcc-cetesb-2024#19": {
+  "topic": "mat-medidas",
+  "note": null
+ },
+ "fcc-cetesb-2024#20": {
+  "topic": "rl-logica-argumentacao",
+  "note": null
+ },
+ "fcc-cetesb-2024#21": {
+  "topic": "inf-internet-email",
+  "note": null
+ },
+ "fcc-cetesb-2024#22": {
+  "topic": "inf-windows",
+  "note": null
+ },
+ "fcc-cetesb-2024#23": {
+  "topic": "inf-excel",
+  "note": null
+ },
+ "fcc-cetesb-2024#24": {
+  "topic": "inf-internet-email",
+  "note": null
+ },
+ "fcc-cetesb-2024#25": {
+  "topic": "inf-seguranca",
+  "note": null
+ },
+ "fcc-cetesb-2024#26": {
+  "topic": "dad-organizacao",
+  "note": null
+ },
+ "fcc-cetesb-2024#27": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-cetesb-2024#28": {
+  "topic": "dad-atos",
+  "note": null
+ },
+ "fcc-cetesb-2024#29": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-cetesb-2024#30": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-cetesb-2024#31": {
+  "topic": "dad-poderes",
+  "note": null
+ },
+ "fcc-cetesb-2024#32": {
+  "topic": "dad-agentes",
+  "note": null
+ },
+ "fcc-cetesb-2024#33": {
+  "topic": "dad-indireta",
+  "note": null
+ },
+ "fcc-cetesb-2024#34": {
+  "topic": "dad-organizacao",
+  "note": null
+ },
+ "fcc-cetesb-2024#35": {
+  "topic": "dad-principios",
+  "note": null
+ },
+ "fcc-cetesb-2024#36": {
+  "topic": "dad-agentes",
+  "note": null
+ },
+ "fcc-cetesb-2024#37": {
+  "topic": "dad-atos",
+  "note": null
+ },
+ "fcc-cetesb-2024#38": {
+  "topic": "dad-atos",
+  "note": null
+ },
+ "fcc-cetesb-2024#39": {
+  "topic": "dad-indireta",
+  "note": null
+ },
+ "fcc-cetesb-2024#40": {
+  "topic": "dad-principios",
+  "note": null
+ },
+ "fcc-cetesb-2024#41": {
+  "topic": "dad-atos",
+  "note": null
+ },
+ "fcc-cetesb-2024#42": {
+  "topic": "dad-indireta",
+  "note": null
+ },
+ "fcc-cetesb-2024#43": {
+  "topic": "dad-organizacao",
+  "note": null
+ },
+ "fcc-cetesb-2024#44": {
+  "topic": "dad-poderes",
+  "note": null
+ },
+ "fcc-cetesb-2024#45": {
+  "topic": "dad-indireta",
+  "note": null
+ },
+ "fcc-cetesb-2024#46": {
+  "topic": "nap-motivacao-lideranca",
+  "note": null
+ },
+ "fcc-cetesb-2024#47": {
+  "topic": "nap-estrutura-organizacional",
+  "note": null
+ },
+ "fcc-cetesb-2024#48": {
+  "topic": "cor-cultura",
+  "note": null
+ },
+ "fcc-cetesb-2024#49": {
+  "topic": "aml-curva-abc",
+  "note": null
+ },
+ "fcc-cetesb-2024#50": {
+  "topic": "tga-funcoes",
+  "note": null
+ },
+ "fcc-cetesb-2024#51": {
+  "topic": "fora",
+  "note": null
+ },
+ "fcc-cetesb-2024#52": {
+  "topic": "aml-compras",
+  "note": null
+ },
+ "fcc-cetesb-2024#53": {
+  "topic": "cor-conceitos",
+  "note": null
+ },
+ "fcc-cetesb-2024#54": {
+  "topic": "nap-motivacao-lideranca",
+  "note": null
+ },
+ "fcc-cetesb-2024#55": {
+  "topic": "nap-planejamento-niveis",
+  "note": null
+ },
+ "fcc-cetesb-2024#56": {
+  "topic": "ctr-licitacoes",
+  "note": null
+ },
+ "fcc-cetesb-2024#57": {
+  "topic": "ctr-licitacoes",
+  "note": null
+ },
+ "fcc-cetesb-2024#58": {
+  "topic": "ctr-licitacoes",
+  "note": null
+ },
+ "fcc-cetesb-2024#59": {
+  "topic": "ctr-contratos",
+  "note": null
+ },
+ "fcc-cetesb-2024#60": {
+  "topic": "ctr-licitacoes",
+  "note": null
  }
 }
