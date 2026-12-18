@@ -1,4 +1,6 @@
-# Ajuste pendente no Lovable (aguardando créditos)
+# Ajuste do cronograma no Lovable — APLICADO
+
+**Status:** aplicado no Lovable (commit dcd5063) e publicado em 18/12/2026. Os 22 testes passaram e o build passou. O registro abaixo fica como histórico.
 
 A atualização de interface com as questões reais foi feita e publicada em 17/12/2026 (commit Lovable 9d077c8). Ficou pendente uma correção no cronograma.
 
