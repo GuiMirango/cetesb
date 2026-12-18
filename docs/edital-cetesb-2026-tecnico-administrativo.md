@@ -74,8 +74,7 @@ Comportamento Organizacional 3 · Materiais e Logística 5 · Lei 13.303/2016 (a
 Para regenerar os dados:
 
 ```
-cd seed/provas-reais/scripts
-cd seed/provas-reais   # (finalize.py precisa do parsed.json da extração original)
+cd seed/provas-reais   # finalize.py (extração original) precisa do parsed.json, que não está no repositório; final.json já é o resultado dele
 python3 scripts/buildcls.py && python3 scripts/cetesb2024.py && python3 scripts/recur.py && python3 scripts/levels.py && python3 scripts/bank.py && python3 scripts/gensql.py && python3 scripts/estudos.py   # gera load/00..15.sql e load/90.sql
 ```
 
