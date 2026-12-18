@@ -1,4 +1,4 @@
-# Correção de responsividade no celular (pronta para enviar ao Lovable)
+# Correção de responsividade no celular — APLICADA no Lovable (commit 236043a) e publicada em 18/12/2026
 
 Testada numa cópia local em 360, 412 e 1280 px. Antes e depois: https://claude.ai/artifact/168y3NXjuMqPuVG5gwrgfA
 Envie o texto abaixo, a partir de "Correção de responsividade", como uma única mensagem ao Lovable.
