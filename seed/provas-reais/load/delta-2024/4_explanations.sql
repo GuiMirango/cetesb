@@ -1,0 +1,2 @@
+UPDATE questions q SET explanation = regexp_replace(q.explanation, E'\nProva original: [^\n]*$', '') || E'\nProva original (cópia arquivada): ' || e.source_url
+FROM exams e WHERE e.id = q.exam_id AND q.is_real AND q.exam_id <> 'fcc-cetesb-2024';

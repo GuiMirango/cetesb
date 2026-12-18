@@ -1,0 +1,8 @@
+UPDATE topics SET recurrence_sample = 17,
+ fcc_pattern = replace(replace(replace(fcc_pattern, 'das 16 provas): ', 'das 17 provas): '), 'deste tópico nas 16 provas analisadas', 'deste tópico nas 17 provas analisadas'), 'das 16 provas analisadas', 'das 17 provas analisadas')
+WHERE id NOT IN ('aml-compras','aml-curva-abc','cor-conceitos','cor-cultura','ctr-contratos','ctr-licitacoes','dad-agentes','dad-atos','dad-indireta','dad-organizacao','dad-poderes','dad-principios','inf-excel','inf-internet-email','inf-seguranca','inf-windows','lp-conectivos','lp-interpretacao','lp-morfossintaxe','lp-pontuacao','lp-pronomes','lp-reescrita','lp-semantica','lp-tempos-modos','mat-equacoes','mat-medidas','mat-razao-proporcao','mat-tabelas-graficos','nap-estrutura-organizacional','nap-motivacao-lideranca','nap-planejamento-niveis','rl-logica-argumentacao','tga-funcoes');
+UPDATE questions q SET badge = 'Tema caiu ' || t.real_question_count || '× em ' || t.real_exam_count || ' das 17 provas analisadas'
+FROM topics t WHERE t.id = q.topic_id AND q.is_real;
+WITH b AS (SELECT subject_id, min(sort_order) FILTER (WHERE sort_order<999) base FROM topics GROUP BY subject_id),
+r AS (SELECT t.id, b.base + row_number() OVER (PARTITION BY t.subject_id ORDER BY t.real_question_count DESC, t.sort_order) - 1 AS so FROM topics t JOIN b USING (subject_id))
+UPDATE topics t SET sort_order = r.so*10 FROM r WHERE r.id=t.id;
